@@ -1,0 +1,18 @@
+{
+ "formato": 1,
+ "gerado": "2026-12-24T11:12:57Z",
+ "idiomas": [
+  {
+   "commit": "",
+   "formato_traducao": 2,
+   "gerado": "2026-12-24T11:12:57Z",
+   "id": "pt-br",
+   "linhas": 116089,
+   "manifest": "pt-br/manifest.json",
+   "min_addon": 122,
+   "nome": "Português (Brasil)",
+   "partes": 64,
+   "versao": "1"
+  }
+ ]
+}

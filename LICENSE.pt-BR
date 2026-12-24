@@ -1,0 +1,72 @@
+Elglass Internal Translate — Licença de uso
+===========================================
+
+Copyright (c) 2026 DracanX. Todos os direitos reservados.
+Autor: DracanX
+Repositório oficial: https://github.com/DracanX/Elglass_Internal_Translate
+
+English version: LICENSE
+
+Esta licença vale para a DISTRIBUIÇÃO PÚBLICA do addon: o complemento
+compilado (DLL), os executáveis e o tradutor, os dados de catálogo e os
+arquivos de tradução. O CÓDIGO-FONTE não é distribuído nem licenciado aqui —
+todos os direitos sobre o código-fonte continuam com o autor.
+
+Baseada na PolyForm Noncommercial License 1.0.0
+(https://polyformproject.org/licenses/noncommercial/1.0.0), com os termos
+adicionais abaixo.
+
+1. PERMITIDO (sem custo)
+   a) Usar o addon, de qualquer forma e para qualquer finalidade, desde que a
+      finalidade seja NÃO COMERCIAL — uso pessoal no Guild Wars 2, eventos e
+      servidores comunitários, guias, wikis, streams, vídeos e análises.
+   b) Copiar e redistribuir o pacote público, inteiro e sem alterações, para
+      qualquer fim não comercial — inclusive espelhos e forks no GitHub —,
+      desde que esta licença e os avisos de autoria acompanhem cada cópia e
+      que nada seja cobrado.
+   c) Relatar problemas e sugerir correções no repositório oficial.
+
+2. PROIBIDO sem autorização prévia e por escrito do autor
+   a) Qualquer USO COMERCIAL: vender, alugar, licenciar, cobrar por instalação
+      ou suporte, embutir o addon em produto ou serviço pago, ou monetizá-lo
+      (por exemplo, download pago ou anúncios colocados no próprio addon).
+   b) MODIFICAR, adaptar, traduzir ou reempacotar os binários, ou criar obras
+      derivadas a partir deles (versões remendadas, forks com alterações).
+   c) ENGENHARIA REVERSA: descompilar, desmontar, depurar em nível de
+      instrução, extrair símbolos, endereços de gancho, tabelas ou qualquer
+      outro dado interno dos binários — exceto na medida em que a lei aplicável
+      expressamente permita, apesar desta restrição.
+   d) Remover, ocultar ou alterar esta licença, o nome do autor, os recursos
+      da assinatura ou qualquer aviso de autoria nos binários ou nos logs.
+
+3. FORKS E REDISTRIBUIÇÃO
+   Cópias sem alterações e sem fins comerciais — inclusive forks e espelhos no
+   GitHub — são permitidas conforme o item 1(b). Um fork que use o addon
+   comercialmente, o modifique ou faça engenharia reversa viola esta licença;
+   o autor pode denunciá-lo ao serviço de hospedagem (por exemplo, notificação
+   DMCA do GitHub) e adotar outras medidas legais.
+
+4. MARCA
+   "Elglass Internal Translate" é nome/marca do autor. O uso do nome não
+   concede nenhum direito sobre a marca.
+
+5. TERCEIROS
+   Os componentes em `third_party/` mantêm as suas próprias licenças, que
+   prevalecem sobre esta para aquele código:
+   - Dear ImGui 1.80 (core) — MIT, ver `third_party/imgui/LICENSE.txt`;
+   - SQLite 3.50.4 (amalgamação) — domínio público.
+   O restante do projeto não pode ser redistribuído sob outra licença.
+
+6. QUEBRA DE LICENÇA
+   Qualquer uso fora do permitido no item 1 encerra automaticamente a
+   autorização de uso concedida aqui. O autor se reserva o direito de adotar
+   as medidas cabíveis.
+
+7. ISENÇÃO
+   O addon é fornecido "como está", sem garantir adequação a um propósito
+   específico. O autor não responde por danos decorrentes do uso, inclusive
+   os causados por versões do jogo ou do host de addons (Nexus) diferentes
+   das suportadas.
+
+Este projeto não é afiliado à ArenaNet, à NCSOFT nem ao host de addons
+Nexus/Raidcore.GG. Guild Wars 2 é marca de seus respectivos titulares.

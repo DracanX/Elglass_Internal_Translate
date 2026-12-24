@@ -1,0 +1,72 @@
+Elglass Internal Translate — License
+====================================
+
+Copyright (c) 2026 DracanX. All rights reserved.
+Author: DracanX
+Official repository: https://github.com/DracanX/Elglass_Internal_Translate
+
+Version in Portuguese: LICENSE.pt-BR
+
+This license applies to the PUBLIC distribution of the addon: the compiled
+addon (DLL), its executables and translator, the catalog data and the
+translation files. The SOURCE CODE is not distributed and is not licensed
+here — all rights to the source code remain with the author.
+
+Based on the PolyForm Noncommercial License 1.0.0
+(https://polyformproject.org/licenses/noncommercial/1.0.0), with the
+additional terms below.
+
+1. PERMITTED (free of charge)
+   a) Use the addon, in any way and for any purpose, as long as the purpose
+      is NONCOMMERCIAL — personal use in Guild Wars 2, community events and
+      servers, guides, wikis, streams, videos and reviews.
+   b) Copy and redistribute the public package, in whole and unchanged, for
+      any noncommercial purpose — including mirroring and GitHub forks —
+      provided that this license and the author notices travel with every copy
+      and that no charge is made.
+   c) Report problems and suggest fixes in the official repository.
+
+2. PROHIBITED without the author's prior written permission
+   a) Any COMMERCIAL use: selling, renting, licensing, charging for
+      installation or support, bundling the addon into a paid product or
+      service, or monetizing it (for example, paid downloads or ads placed on
+      the addon itself).
+   b) MODIFYING, adapting, translating or repackaging the binaries, or
+      creating derivative works from them (patched builds, forks with changes).
+   c) REVERSE ENGINEERING: decompiling, disassembling, debugging at instruction
+      level, extracting symbols, hook addresses, tables or any other internal
+      data from the binaries — except to the extent that applicable law
+      expressly allows it despite this restriction.
+   d) Removing, hiding or altering this license, the author's name, the
+      signature resources or any authorship notice in the binaries or logs.
+
+3. FORKS AND REDISTRIBUTION
+   Unchanged, noncommercial copies — including GitHub forks and mirrors — are
+   permitted as stated in section 1(b). A fork that uses the addon
+   commercially, modifies it or reverse engineers it violates this license;
+   the author may report it to the hosting service (for example, a GitHub
+   DMCA notice) and take other legal measures.
+
+4. TRADEMARK
+   "Elglass Internal Translate" is the author's name. This license grants no
+   right to use the name as a trademark.
+
+5. THIRD-PARTY COMPONENTS
+   Components listed in third_party/ keep their own licenses, which prevail
+   for that code:
+   - Dear ImGui 1.80 (core) — MIT, see third_party/imgui/LICENSE.txt;
+   - SQLite 3.50.4 (amalgamation) — public domain.
+   The rest of the project may not be redistributed under another license.
+
+6. BREACH
+   Any use outside section 1 ends this license automatically. The author
+   reserves the right to take the appropriate legal measures.
+
+7. DISCLAIMER
+   The addon is provided "as is", without any warranty of fitness for a
+   particular purpose. The author is not liable for damages arising from its
+   use, including those caused by versions of the game or of the addon host
+   (Nexus) other than the supported ones.
+
+This project is not affiliated with ArenaNet, NCSOFT or Nexus/Raidcore.GG.
+Guild Wars 2 is a trademark of its respective owners.
