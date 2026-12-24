@@ -2,335 +2,335 @@
  "arquivo": "{n}.jsonl",
  "arquivos": [
   {
-   "linhas": 1803,
-   "md5": "52f29a18f4bc3ef046273816b2a75c1c",
+   "linhas": 223,
+   "md5": "fdbf6454889f88c84b4afa44f67c6690",
    "n": "00"
   },
   {
-   "linhas": 1929,
-   "md5": "90b4f3b07b5302dd598d3268d46c8ffb",
+   "linhas": 230,
+   "md5": "643a3287a3987878ba6c8811758f1c35",
    "n": "01"
   },
   {
-   "linhas": 1852,
-   "md5": "3a09ab000dd25edfe9da613f7880663c",
+   "linhas": 233,
+   "md5": "3dd40ef28c9663bd793af1cc919039f1",
    "n": "02"
   },
   {
-   "linhas": 1805,
-   "md5": "2acd6df6a01d88dc62956d1ff19749d0",
+   "linhas": 218,
+   "md5": "9c91986dc7e348848d8d4d613f4ee7d3",
    "n": "03"
   },
   {
-   "linhas": 1804,
-   "md5": "ec2597299bd543271647e916e7543c9a",
+   "linhas": 235,
+   "md5": "02533f84a16af5d6cd7ac274a5ff5a3b",
    "n": "04"
   },
   {
-   "linhas": 1835,
-   "md5": "ae7adb7287158f4f5118ce4775968bd2",
+   "linhas": 238,
+   "md5": "6e6905d1414b24c6b5b8c59bae57ff8d",
    "n": "05"
   },
   {
-   "linhas": 1744,
-   "md5": "34dbd19dc9b14106292634a1863876f9",
+   "linhas": 198,
+   "md5": "84685cc2d31c804009d3c0cd66e5361a",
    "n": "06"
   },
   {
-   "linhas": 1817,
-   "md5": "358961726aef92a828f207c9a0418a74",
+   "linhas": 230,
+   "md5": "833c5ec21f1f5c7707119552a831e94e",
    "n": "07"
   },
   {
-   "linhas": 1912,
-   "md5": "6bc48f6952f2240b32980b7f30e00001",
+   "linhas": 221,
+   "md5": "12a71cbca36160f02a5a48ea18101ed2",
    "n": "08"
   },
   {
-   "linhas": 1887,
-   "md5": "93b4d71e73fe401cd0478e971532300b",
+   "linhas": 249,
+   "md5": "c0c8bfdbf4098fc024b7b7960158ccac",
    "n": "09"
   },
   {
-   "linhas": 1733,
-   "md5": "4e73a4c5490d9b5947243ea61a314e6a",
+   "linhas": 195,
+   "md5": "0f38dab1db4d3e6a7f9e1706994703a5",
    "n": "10"
   },
   {
-   "linhas": 1842,
-   "md5": "f45cd3f9bacfba4997f317b34bec87b5",
+   "linhas": 229,
+   "md5": "91a3895b287b4bcad3685e9f0327c411",
    "n": "11"
   },
   {
-   "linhas": 1867,
-   "md5": "8c45cf7a65726cdcbb3ca82457289820",
+   "linhas": 230,
+   "md5": "38a26fc6063acbab7b13359b174a2ea7",
    "n": "12"
   },
   {
-   "linhas": 1807,
-   "md5": "a9bfb429c20e643897b0871320494248",
+   "linhas": 252,
+   "md5": "3420e41cdd67561bcdaaa3feed9f6245",
    "n": "13"
   },
   {
-   "linhas": 1855,
-   "md5": "123d0ecd072ec7359f2f1e688b003bf5",
+   "linhas": 221,
+   "md5": "43161612337556533e27c9145ec0e3f0",
    "n": "14"
   },
   {
-   "linhas": 1785,
-   "md5": "ab91fdd4527e24caabb68acbbb7bbd66",
+   "linhas": 221,
+   "md5": "b7d0a216d6561c8b5c5bbfe4cb511ce5",
    "n": "15"
   },
   {
-   "linhas": 1852,
-   "md5": "59d676ebbd00b2f5ff94b28389e680f9",
+   "linhas": 251,
+   "md5": "f94d11e16a54dd76e37433ddf940540d",
    "n": "16"
   },
   {
-   "linhas": 1850,
-   "md5": "67afeff18303b96a78e7c571e36bd7f7",
+   "linhas": 232,
+   "md5": "ddadb1aa76713d1a6836744af7345a81",
    "n": "17"
   },
   {
-   "linhas": 1801,
-   "md5": "e968325018e6205d3f2f6f95abbadc98",
+   "linhas": 202,
+   "md5": "eb04bf3333300bfca8a71ec53dc4eb72",
    "n": "18"
   },
   {
-   "linhas": 1847,
-   "md5": "982eab4ac2d119256484102873b2d0e1",
+   "linhas": 263,
+   "md5": "998da2190aff6290b95a6dc8542e4e5e",
    "n": "19"
   },
   {
-   "linhas": 1809,
-   "md5": "b1adf980ad439be3c9889a048715b9bf",
+   "linhas": 221,
+   "md5": "99f5f100212bc06a46ffed9f566b9e55",
    "n": "20"
   },
   {
-   "linhas": 1794,
-   "md5": "9f008f1c4095ec671f7d7d3c21f2cade",
+   "linhas": 243,
+   "md5": "3297ba451713b0a3c11ec0b218065b92",
    "n": "21"
   },
   {
-   "linhas": 1865,
-   "md5": "24a552e1cbc84382d36324c4cd358bf8",
+   "linhas": 237,
+   "md5": "ffbbded0c9d236963ab7c3129208d17f",
    "n": "22"
   },
   {
-   "linhas": 1821,
-   "md5": "b2fe2a077c583f3231eeb776ad759ceb",
+   "linhas": 224,
+   "md5": "d2ead2d6deeea8da8244c47aa52d9945",
    "n": "23"
   },
   {
-   "linhas": 1836,
-   "md5": "c630a01ea0c20b01e56b9658e11d050d",
+   "linhas": 242,
+   "md5": "4d29d417085f2745466f1512072bf2df",
    "n": "24"
   },
   {
-   "linhas": 1788,
-   "md5": "109615fbdfd3d689364d916bf0b25b18",
+   "linhas": 227,
+   "md5": "9a27f82ec0eea450f2c9589dbc27fbd7",
    "n": "25"
   },
   {
-   "linhas": 1861,
-   "md5": "c88c4450ae3daf89834c524d376bf7fb",
+   "linhas": 225,
+   "md5": "f5a1a2679526e8bb5e657d576fff8245",
    "n": "26"
   },
   {
-   "linhas": 1788,
-   "md5": "ea0805a8cad3dbbe00fe5edc55693193",
+   "linhas": 215,
+   "md5": "c4d28e743a17b1f4a3a971c307863735",
    "n": "27"
   },
   {
-   "linhas": 1791,
-   "md5": "582994633ef02b2a3291dc21f6dcec11",
+   "linhas": 232,
+   "md5": "8d062f8db707ced971bdd18ad6407cf8",
    "n": "28"
   },
   {
-   "linhas": 1760,
-   "md5": "664d8cf273148e1fcc2345da1b39bfbc",
+   "linhas": 243,
+   "md5": "de5738fd659b1bc51dd2f4fc85e44e3d",
    "n": "29"
   },
   {
-   "linhas": 1868,
-   "md5": "3167af967b0c2e89f9a5c0f680bbb2f2",
+   "linhas": 235,
+   "md5": "d9838864d426aac8fd0e5ee20e429224",
    "n": "30"
   },
   {
-   "linhas": 1823,
-   "md5": "a25f5239ff1b37e88eb30a16f372f27d",
+   "linhas": 219,
+   "md5": "214240436710aff343943f657eccfe5f",
    "n": "31"
   },
   {
-   "linhas": 1767,
-   "md5": "288d4af49b5f8d0eb04150a131e1e2db",
+   "linhas": 246,
+   "md5": "de6e0759f358bbe311edf700a530c1f7",
    "n": "32"
   },
   {
-   "linhas": 1815,
-   "md5": "8a4b7f6495f28d68805a00ec12cf0b8e",
+   "linhas": 229,
+   "md5": "3e02398172a4377e2fc683841eb0a3be",
    "n": "33"
   },
   {
-   "linhas": 1803,
-   "md5": "e5333c495d91a6ea69966d7f66335d33",
+   "linhas": 235,
+   "md5": "f94ef8045d15b28130c1221f5ffce4df",
    "n": "34"
   },
   {
-   "linhas": 1794,
-   "md5": "d5974c09f3f3abefa3192ff44e4ff4d7",
+   "linhas": 220,
+   "md5": "c89f842e5ca2563141a9119cdf8cd512",
    "n": "35"
   },
   {
-   "linhas": 1747,
-   "md5": "c6f990f74c91d16ad4c7352a0c630a35",
+   "linhas": 221,
+   "md5": "01d73c8e607a0420835a6eaadc4e0e99",
    "n": "36"
   },
   {
-   "linhas": 1882,
-   "md5": "62faa8cd02e0a5895dab91a8581b7df8",
+   "linhas": 219,
+   "md5": "620139acf07937aa817dc0845a7daa21",
    "n": "37"
   },
   {
-   "linhas": 1820,
-   "md5": "1a742a8c3ec01a0e707bdf9e3535106c",
+   "linhas": 228,
+   "md5": "e14193f75b56f82e35092efd47178797",
    "n": "38"
   },
   {
-   "linhas": 1813,
-   "md5": "3f8acb6f9ae175b0a209d90e1a43fd15",
+   "linhas": 213,
+   "md5": "cc95fe31abced00c4429e7e6941cb14b",
    "n": "39"
   },
   {
-   "linhas": 1835,
-   "md5": "34a3d21b35aa3b92d6aae14750784354",
+   "linhas": 254,
+   "md5": "9f8f9af2ddf5033170ce70fdb1b9e094",
    "n": "40"
   },
   {
-   "linhas": 1791,
-   "md5": "4bbe562cab7b743079c3a45e1eec5566",
+   "linhas": 240,
+   "md5": "fcc3b249db6db5539b5ea486d6af4ed2",
    "n": "41"
   },
   {
-   "linhas": 1775,
-   "md5": "61e23bf2d461f5399e6735084a386c52",
+   "linhas": 221,
+   "md5": "3fedc4bc1d3c0f358936837eb0e6ac99",
    "n": "42"
   },
   {
-   "linhas": 1812,
-   "md5": "af444cd3e34c619cd823a7a79f43b640",
+   "linhas": 233,
+   "md5": "26f60d6092751bacf27e84f2b00390d0",
    "n": "43"
   },
   {
-   "linhas": 1821,
-   "md5": "1ff2e1f92f50d567fd93a3b4b530662a",
+   "linhas": 233,
+   "md5": "6ad4bacd5099fd426b9c14f1c0622940",
    "n": "44"
   },
   {
-   "linhas": 1842,
-   "md5": "d0428baa7760061438c2b537f738b1a0",
+   "linhas": 245,
+   "md5": "ebc1c3fe6c4d005c0f35d7b86d67d7f6",
    "n": "45"
   },
   {
-   "linhas": 1806,
-   "md5": "eefe4a26f24c04fb67e317d27b1f0a18",
+   "linhas": 237,
+   "md5": "ad2de5990362afee682378c7761169b9",
    "n": "46"
   },
   {
-   "linhas": 1770,
-   "md5": "dc5424bee4da507ae12b0571eed68b01",
+   "linhas": 228,
+   "md5": "90fa43c9fcb6e8616f284817ca546bca",
    "n": "47"
   },
   {
-   "linhas": 1815,
-   "md5": "6c9dd4dcc3fa81378a3b0c880c45b988",
+   "linhas": 183,
+   "md5": "4a2f763487e2e66a23a236f0d68103b5",
    "n": "48"
   },
   {
-   "linhas": 1738,
-   "md5": "0cefe93e6dbbe1808822b7e878e2f1ab",
+   "linhas": 185,
+   "md5": "4f672ac5d8821c823e6c7666ec7a46cc",
    "n": "49"
   },
   {
-   "linhas": 1768,
-   "md5": "b7aa9c30a2632ef3c558e8af01a91bf7",
+   "linhas": 216,
+   "md5": "e13bfb242906c0911ee23c99613fe14c",
    "n": "50"
   },
   {
-   "linhas": 1753,
-   "md5": "74476614e4cb2b297c6201249c1129aa",
+   "linhas": 239,
+   "md5": "87e54f2967b6d53c4e430ecff92b5a7f",
    "n": "51"
   },
   {
-   "linhas": 1785,
-   "md5": "edc62bb5adcffd2ca08eb644fb47d724",
+   "linhas": 223,
+   "md5": "8b241159646fcaae49a04e26f9e5814f",
    "n": "52"
   },
   {
-   "linhas": 1836,
-   "md5": "045dfd9293a19ac00a72004864949ad6",
+   "linhas": 215,
+   "md5": "4cc2c715753af1dddccfa0871f77e139",
    "n": "53"
   },
   {
-   "linhas": 1697,
-   "md5": "ff49d73aa8aa01158ef24c62bf72a62d",
+   "linhas": 217,
+   "md5": "0bbfad3b620ea7b919f34d6667078e4c",
    "n": "54"
   },
   {
-   "linhas": 1821,
-   "md5": "fd742c3cf8ec02cebe2a024eb0b71f86",
+   "linhas": 235,
+   "md5": "3b8cbab156d1de3ebf9ccbc69eb5c0ac",
    "n": "55"
   },
   {
-   "linhas": 1845,
-   "md5": "2104a342b8932249e8cb30a9398c5a3b",
+   "linhas": 230,
+   "md5": "1380a8e7e7eb7d180237997d5361a944",
    "n": "56"
   },
   {
-   "linhas": 1840,
-   "md5": "337b0403bb1b0b01ee9411bf5fc0a015",
+   "linhas": 226,
+   "md5": "56770934a08c9417088fc7c2a89835b2",
    "n": "57"
   },
   {
-   "linhas": 1794,
-   "md5": "4727c918120eea685c5184c6909c0f4a",
+   "linhas": 215,
+   "md5": "1a6e145619dee7f28b14a6b6f7179e8d",
    "n": "58"
   },
   {
-   "linhas": 1856,
-   "md5": "7e76b84293e74786c0714d29dcc6a465",
+   "linhas": 242,
+   "md5": "768883f69e67d25668bd85ee914aef0d",
    "n": "59"
   },
   {
-   "linhas": 1769,
-   "md5": "4b97682f73aa8a95c03520facb9995c2",
+   "linhas": 251,
+   "md5": "94fac2e41569441449c58dc240c7d625",
    "n": "60"
   },
   {
-   "linhas": 1767,
-   "md5": "799c0ff96b6ea24dd1ea599060d1df4f",
+   "linhas": 218,
+   "md5": "7e6074af8d02f1442c79b6e8d7318fd8",
    "n": "61"
   },
   {
-   "linhas": 1839,
-   "md5": "9da734aae3343d72f63d06badf682d9c",
+   "linhas": 199,
+   "md5": "f5851f158f50604953856824e4748ea0",
    "n": "62"
   },
   {
-   "linhas": 1842,
-   "md5": "8b651ffcadfea5a93b69e307986322f4",
+   "linhas": 224,
+   "md5": "391d4ee8307f4f236644bffb15819bdd",
    "n": "63"
   }
  ],
  "colunas": "hash,en,pt,cat",
- "commit": "",
+ "commit": "042545393300",
  "formato": 2,
- "gerado": "2026-12-24T11:12:57Z",
+ "gerado": "2026-12-24T23:02:08Z",
  "idioma": "pt-br",
- "linhas": 116089,
+ "linhas": 14554,
  "min_addon": 122,
  "partes": 64,
  "sem_ingles": 0,
  "url": "https://dracanx.github.io/Elglass_Internal_Translate/translations/pt-br/partes/{n}.jsonl?v={commit}",
- "versao": "1"
+ "versao": "2"
 }
