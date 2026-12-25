@@ -14,6 +14,8 @@
 {"hash":-9089960824639172338,"en":"Entrapment: The Deep","pt":"Encurralamento: As Profundezas","cat":""}
 {"hash":-9088074450062841906,"en":"Chilling Shield","pt":"Escudo Gelado","cat":""}
 {"hash":-9079611988840370674,"en":"Gather parcels for the Cavalier Express before time runs out!","pt":"Reúna as encomendas para o Cavalier Express antes que o tempo acabe!","cat":""}
+{"hash":-9074080676832302770,"en":"Gather bloodstone samples from the chamber to assist Researcher Vixx.","pt":"Recolha amostras de pedra de sangue da câmara para auxiliar a pesquisadora Vixx.","cat":""}
+{"hash":-9069550061609070898,"en":"Rot Stalker Shoulder Skin[s]","pt":"Pele de ombro do Rot Stalker[s]","cat":"api"}
 {"hash":-9059372482440826034,"en":"Adept Bladesworn","pt":"Espadachim Adepto","cat":""}
 {"hash":-9008265520233942002,"en":"Potted Palm[s]","pt":"Palmeira em vaso[s]","cat":""}
 {"hash":-8998806514822802354,"en":"Chat with Rama","pt":"Bate-papo com Rama","cat":""}
@@ -24,6 +26,8 @@
 {"hash":-8947114880935225906,"en":"Defend the logging camp.+?","pt":"Defenda o acampamento madeireiro.","cat":""}
 {"hash":-8945855685545089394,"en":"Double-click to unlock the first collection in the journey to craft Storm, the precursor to the Legendary","pt":"Clique duas vezes para desbloquear a primeira coleção na jornada para criar a Tempestade, a precursora da Lendária.","cat":""}
 {"hash":-8942808521002627826,"en":"Greetings to you,   Exemplary effort, %str1%. You've got a real knack for fighting ghosts. My soldiers have started a friendly competition to try and keep up with you.   But you have set the bar pretty high.   — Zalvax Brokenclaw","pt":"Saudações,   Esforço exemplar, %str1%. Você tem um talento nato para lutar contra fantasmas. Meus soldados iniciaram uma competição amigável para tentar acompanhar você.   Mas você elevou bastante o nível.   — Zalvax GarraQuebrada","cat":""}
+{"hash":-8941767309071984434,"en":"Motivation Cost per Interval.","pt":"Custo da motivação por intervalo.","cat":""}
+{"hash":-8930226974391700594,"en":"This backpack skin has no stats of its own.!P","pt":"Esta skin de mochila não possui atributos próprios.","cat":""}
 {"hash":-8911742720779664562,"en":"This chest skin has no stats of its own.-G","pt":"Esta skin de peito não possui atributos próprios.-G","cat":""}
 {"hash":-8910823737525781682,"en":"Ice Reaver Greaves now available!","pt":"Grevas Ice Reaver já disponíveis!","cat":""}
 {"hash":-8906337252275428146,"en":"Return to Dry Top 2","pt":"Voltar para a parte superior seca 2","cat":"api"}
@@ -45,11 +49,14 @@
 {"hash":-8706636905362511986,"en":"Transcript of a page from the Parable of Melandru.JS","pt":"Transcrição de uma página da Parábola de Melandru.JS","cat":""}
 {"hash":-8696857450209869682,"en":"Tray[s] of Chocolate Raspberry Cookies","pt":"Bandeja[s] de biscoitos de chocolate e framboesa","cat":""}
 {"hash":-8691522467183860018,"en":"%str1%%str2%Dolyak Gauntlets%str3%%str4%","pt":"%str1%%str2%Manoplas Dolyak%str3%%str4%","cat":""}
+{"hash":-8677809137851139122,"en":"Cardinal Adina","pt":"Cardeal Adina","cat":""}
 {"hash":-8677677374397864498,"en":"Shrengra's Warhorn","pt":"Corneta de Guerra de Shrengra","cat":""}
 {"hash":-8669683887298419442,"en":"Caithe's Remorse","pt":"O Remorso de Caithe","cat":""}
 {"hash":-8665122965765686962,"en":"%str1%%str2%Staff of the Dragon's Deep%str3%%str4%","pt":"%str1%%str2%Cajado das Profundezas do Dragão%str3%%str4%","cat":""}
+{"hash":-8663568043033112562,"en":"Always Show Party Health Bars×;","pt":"Sempre mostre as barras energéticas da festa×;","cat":""}
 {"hash":-8662769633460209330,"en":"Fine Fish Fillet[s]","pt":"Filé de peixe fino[s]","cat":""}
 {"hash":-8659384147377994418,"en":"As we discussed, I'd like you to look into the problems Warmaster Dalia Caisson's artillery unit has been having near Mount Maelstrom. She's experienced a rash of missing personnel, lost supplies, and garbled orders. This is one of our best units and it occupies a key position, so that battery needs to function perfectly. Report to Caisson and see what you can do to help her solve her communication problems.","pt":"Como conversamos, gostaria que você investigasse os problemas que a unidade de artilharia da Mestra de Guerra Dalia Caisson vem enfrentando perto do Monte Maelstrom. Ela tem sofrido com uma série de desaparecimentos de pessoal, extravio de suprimentos e ordens confusas. Esta é uma de nossas melhores unidades e ocupa uma posição crucial, portanto, a bateria precisa funcionar perfeitamente. Informe Caisson e veja o que você pode fazer para ajudá-la a resolver seus problemas de comunicação.","cat":""}
+{"hash":-8650866584054124530,"en":"Listening Device","pt":"Dispositivo de escuta","cat":""}
 {"hash":-8645613422867833074,"en":"Chal-Moo, leader of the Shriekers' prime rival, the Sapphire Sisterhood, stood rigidly in the moonlight. His tattooed, recently moisturized torso seemed to hypnotize Tantra's gaze.","pt":"Chal-Moo, líder da principal rival dos Shriekers, a Irmandade Safira, permanecia rígido sob o luar. Seu torso tatuado e recentemente hidratado parecia hipnotizar o olhar de Tantra.","cat":""}
 {"hash":-8623903663591105202,"en":"Majestic Sword","pt":"Espada Majestosa","cat":""}
 {"hash":-8615513481417237362,"en":"Defended Airship Crash Site","pt":"Local do acidente com dirigível defendido","cat":""}
@@ -69,6 +76,7 @@
 {"hash":-8526428904894333234,"en":"Master of Om","pt":"Mestre de Om","cat":""}
 {"hash":-8524824757648164082,"en":"2. Outreach","pt":"2. Divulgação","cat":""}
 {"hash":-8500709896946666802,"en":"Brackish Skale","pt":"Escala salobra","cat":"npc"}
+{"hash":-8499482777807029362,"en":"of the Forgeman","pt":"do ferreiro","cat":""}
 {"hash":-8485350832946169010,"en":"Complete 8 PvP Era objectives.","pt":"Complete 8 objetivos da Era PvP.","cat":""}
 {"hash":-8480918461093020082,"en":"Shark Figurine[s]","pt":"Estatueta de Tubarão[s]","cat":""}
 {"hash":-8452992275239050034,"en":"Purchase an Essence of Balance from the Faction Provisioner at the Bastion of Balance","pt":"Adquira uma Essência do Equilíbrio com o Fornecedor da Facção no Bastião do Equilíbrio.","cat":""}
@@ -85,6 +93,7 @@
 {"hash":-8336751894678877490,"en":"Earn 22 points in the Guild Wars Reforged Hall of Monuments to unlock this reward.??","pt":"Ganhe 22 pontos no Salão dos Monumentos de Guild Wars Reforged para desbloquear esta recompensa.","cat":""}
 {"hash":-8336500535321713138,"en":"Improves damage for the rifle and the harpoon gun.z","pt":"Aumenta o dano do rifle e da arma de arpão.","cat":""}
 {"hash":-8335834374631129138,"en":"Serious sun protection.","pt":"Proteção solar rigorosa.","cat":""}
+{"hash":-8324260494996814898,"en":"Enter the Tower of Nightmares.x","pt":"Entre na Torre dos Pesadelos.x","cat":""}
 {"hash":-8318390684674809266,"en":"Swing and hit multiple foes with your rusty greatsword.","pt":"Balance e ataque vários inimigos com sua espada grande enferrujada.","cat":""}
 {"hash":-8318355029141064946,"en":"Your allies have enabled an emergency waypoint at the Coliseum of the Midnight King. Use it to quickly return to the fight!","pt":"Seus aliados ativaram um ponto de referência de emergência no Coliseu do Rei da Meia-Noite. Use-o para retornar rapidamente à luta!","cat":""}
 {"hash":-8287169676903395314,"en":"Scientific Torch Skin[s]","pt":"Pele de tocha científica[s]","cat":""}
@@ -109,6 +118,7 @@
 {"hash":-8164740525264030898,"en":"Local Response: Silverwastes 1","pt":"Resposta local: Silverwastes 1","cat":""}
 {"hash":-8153255973930642738,"en":"Aureate Warhammer Skin[s]","pt":"Pele de Martelo de Guerra Áurea[s]","cat":""}
 {"hash":-8150850793299125362,"en":"Coalescence III: Culmination","pt":"Coalescência III: Culminação","cat":"api"}
+{"hash":-8127770659643104114,"en":"<quote=118>: We wouldn't have won this battle without you. Thank you. Now, go get some rest. We've got a lot of work ahead of us.","pt":"<quote=118>: Não teríamos vencido esta batalha sem você. Obrigado. Agora, vá descansar. Temos muito trabalho pela frente.","cat":""}
 {"hash":-8114983734667332786,"en":"Metal Helm","pt":"Capacete de metal","cat":""}
 {"hash":-8095910454583298354,"en":"Hold 2 Capture Points for 3 Minutes","pt":"Mantenha 2 pontos de captura por 3 minutos.","cat":""}
 {"hash":-8075924539384063154,"en":"Forager Sneckit","pt":"Coletor Sneckit","cat":""}
@@ -117,6 +127,7 @@
 {"hash":-8014567811085499570,"en":"Aetherblade Medium Legging Skin[s]","pt":"Pele de Calça Média Aetherblade[s]","cat":""}
 {"hash":-7982947308362972210,"en":"Roll for Greed","pt":"Role para Ganância","cat":""}
 {"hash":-7968910917538682866,"en":"Unlocks all recipes needed to craft Storm (Second Tier).\"T","pt":"Desbloqueia todas as receitas necessárias para fabricar Tempestade (Segundo Nível).","cat":""}
+{"hash":-7967310934830555762,"en":"%str1%%str2%Forge Guard's Medium Leggings%str3%%str4%","pt":"%str1%%str2%Calças Médias da Guarda da Forja%str3%%str4%","cat":""}
 {"hash":-7963763982746697714,"en":"Legendary Centaur Stance","pt":"Postura Lendária do Centauro","cat":""}
 {"hash":-7960584380406323698,"en":"Located high in the mountains of the Bitterfrost Frontier, the vantage point offers an amazing view of the land.","pt":"Localizado no alto das montanhas da Fronteira de Bitterfrost, o mirante oferece uma vista deslumbrante da região.","cat":""}
 {"hash":-7959467948816161138,"en":"Fused Short Bow Skin[s]","pt":"Pele de Arco Curto Fundido[s]","cat":""}
@@ -157,6 +168,7 @@
 {"hash":-7603639905200078066,"en":"Box[pl:\"Boxes\"] of Cleric's Draconic Armor","pt":"Caixa[pl:\"Caixas\"] de Armadura Dracônica de Clérigo","cat":""}
 {"hash":-7592301450274587506,"en":"Use the Illuminator to capture the light at the top of the Cliffside Fractal.","pt":"Use o Iluminador para capturar a luz no topo do Fractal da Encosta.","cat":""}
 {"hash":-7568808861873603122,"en":"Ultra Shiny Torch","pt":"Tocha Ultra Brilhante","cat":""}
+{"hash":-7568661243067395058,"en":"Mini Beige Warclaw Cub[s]>","pt":"Mini Warclaw Cub Bege[s]>","cat":""}
 {"hash":-7559361214263869554,"en":"Mistburned Barrens Adventure: Silver","pt":"Aventura nas Terras Ardentes da Névoa: Prata","cat":""}
 {"hash":-7552625919778786994,"en":"Crashing Courage","pt":"Coragem Destruída","cat":""}
 {"hash":-7537826274641300722,"en":"Skale Venom","pt":"Veneno de Skale","cat":""}
@@ -202,6 +214,7 @@
 {"hash":-7080460743117182898,"en":"Champion's Comet","pt":"Cometa do Campeão","cat":""}
 {"hash":-7072216585444699122,"en":"Lowland Shore Insight: Geyser Flow","pt":"Análise da costa das terras baixas: Fluxo de gêiser","cat":""}
 {"hash":-7070278868595458418,"en":"Found in the waters of Shipwreck Strand.<br>Fishing Hole: Saltwater<br>Favored Bait: Any<br>Time of Day: Any, Night (Higher Chance)","pt":"Encontrado nas águas de Shipwreck Strand.<br>Local de pesca: Água salgada<br>Isca preferida: Qualquer<br>Hora do dia: Qualquer, Noite (Maior chance)","cat":""}
+{"hash":-7067417701157937266,"en":"Damask Coat Panel[s]","pt":"Painel de casaco de damasco[s]","cat":""}
 {"hash":-7054473458162472434,"en":"Cannot delete the starting role.","pt":"Não é possível excluir a função inicial.","cat":""}
 {"hash":-7053032523759686258,"en":"Bitterfrost Frontier Hero","pt":"Herói da Fronteira de Bitterfrost","cat":""}
 {"hash":-7049234561784265970,"en":"Continue tracking and closing rifts with the Heart.","pt":"Continue monitorando e resolvendo as divergências com o Coração.","cat":""}
@@ -228,7 +241,9 @@
 {"hash":-6891337541435759922,"en":"Mini Iron Legion Soldier","pt":"Soldado Miniatura da Legião de Ferro","cat":""}
 {"hash":-6888923006468799666,"en":"A recipe to make a 10 Slot Ogre Bag","pt":"Uma receita para fazer uma Bolsa de Ogro com 10 Espaços","cat":""}
 {"hash":-6881740806818572594,"en":"Summer Sky Dye[s]","pt":"Corante Céu de Verão[s]","cat":""}
+{"hash":-6879093120326805746,"en":"Malicious White Mantle Icon","pt":"Ícone Maligno do Manto Branco","cat":""}
 {"hash":-6875965004359762034,"en":"Master Mentor","pt":"Mentor Mestre","cat":""}
+{"hash":-6865356216274138226,"en":"Combine 6 Deldrimor Steel Spear Heads, 6 Large Spiritwood Hafts, 6 Vision Crystals, and a Memory of Bearkin's Adversaries to create Nyr Hrammr.  This item is acquired from the achievement \"Klobjarne Geirr: World Boss or Meta-Event Completions.\"","pt":"Combine 6 Pontas de Lança de Aço Deldrimor, 6 Cabos Grandes de Madeira Espiritual, 6 Cristais de Visão e uma Memória dos Adversários de Bearkin para criar Nyr Hrammr.  Este item é obtido na conquista \"Klobjarne Geirr: Chefe Mundial ou Conclusões de Meta-Evento\".","cat":""}
 {"hash":-6805793166996405618,"en":"Steel Lotus Sword Skin[s]","pt":"Pele de Espada de Lótus de Aço[s]","cat":""}
 {"hash":-6798335508442188146,"en":"Complete the Mistward Legguards collection.","pt":"Complete a coleção de Protetores de Pernas Mistward.","cat":""}
 {"hash":-6789012423045336754,"en":"You must own the Hero's Staff skin before you can purchase this weapon.","pt":"Você precisa possuir a skin Cajado do Herói antes de poder comprar esta arma.","cat":""}
@@ -244,15 +259,19 @@
 {"hash":-6732007635795582258,"en":"Feisty Feline Tonic[s]","pt":"Tônico Felino Impetuoso[s]","cat":""}
 {"hash":-6728582992296529778,"en":"Mai's been gone for days now. Probably got herself caught—shouldn't have gone to Yong alone. Been talking to Renyak about what that means. What we should do with her gone.","pt":"Mai está desaparecida há dias. Provavelmente foi pega sozinha — não devia ter ido sozinha para Yong. Estive conversando com Renyak sobre o que isso significa. O que devemos fazer agora que ela sumiu.","cat":""}
 {"hash":-6714117598252232626,"en":"Capture Askalion Hills in Alpine Borderlands and talk to the warclaw spirit there.","pt":"Capture Askalion Hills em Alpine Borderlands e fale com o espírito warclaw que lá se encontra.","cat":""}
+{"hash":-6709627970155629298,"en":"Purchased from Shipwreck Strand merchants with gold or acquired from special trophies acquired occasionally from magic mirrors in Shipwreck Strand.","pt":"Comprados de mercadores da Praia dos Naufrágios com ouro ou obtidos através de troféus especiais adquiridos ocasionalmente em espelhos mágicos na Praia dos Naufrágios.","cat":""}
 {"hash":-6678107087474185586,"en":"Redeem Vouchers","pt":"Resgatar vouchers","cat":""}
+{"hash":-6676000663551273138,"en":"Jackal Rental Post[s]","pt":"Postagem de aluguel de chacal[s]","cat":""}
 {"hash":-6673914046234851698,"en":"While disguised as a Risen, free slaves, attack krait, and destroy their defenses.","pt":"Disfarçado de Ressuscitado, liberte escravos, ataque Krait e destrua suas defesas.","cat":""}
 {"hash":-6641225648974705714,"en":"Gendarran Fields: Stonebore Vaults!S","pt":"Campos de Gendarran: Cofres de Stonebore!S","cat":""}
 {"hash":-6639428934411673906,"en":"Purchase the recipe for this egg dish from Grandmaster Craftsman Hobbs.\"","pt":"Adquira a receita deste prato de ovos com o Grande Mestre Artesão Hobbs.\"","cat":""}
 {"hash":-6619611179859386354,"en":"Mathilde's Spire","pt":"A Torre de Matilde","cat":""}
+{"hash":-6585853935117606258,"en":"Aurkus grins; ushering me in to watch.","pt":"Aurkus sorri, convidando-me a entrar para assistir.","cat":""}
 {"hash":-6572891832736232690,"en":"Value to Your Profession&","pt":"Valor para sua profissão e","cat":""}
 {"hash":-6570762137332227058,"en":"Completing the second chapter of your journey to the legendary scepter Meteorlogicus.","pt":"Concluindo o segundo capítulo de sua jornada em busca do lendário cetro Meteorlogicus.","cat":""}
 {"hash":-6561187845782238002,"en":"Twisted Watchwork Portal Device[s]","pt":"Dispositivo Portal Mecânico Torcido[s]","cat":""}
 {"hash":-6549833435403670706,"en":"Test 5: Creation 23 displays some psychic capabilities and can seemingly attract beings against their will. On a related note, Assistant Megg's arm will likely need a cybernetic replacement.","pt":"Teste 5: A Criação 23 demonstra algumas capacidades psíquicas e aparentemente consegue atrair seres contra a sua vontade. Aliás, o braço da Assistente Megg provavelmente precisará de uma prótese cibernética.","cat":""}
+{"hash":-6549687037414748338,"en":"Deal increased strike damage for each unique condition on a foe.","pt":"Causa dano de ataque aumentado para cada condição única em um inimigo.","cat":""}
 {"hash":-6548531888914153970,"en":"Agony Impedance 1","pt":"Agonia Impedância 1","cat":""}
 {"hash":-6547345671951054578,"en":"Defeat Inquest Enemies or Pirates","pt":"Derrote os inimigos ou piratas da Inquisição.","cat":""}
 {"hash":-6545993316046293490,"en":"<br><br>I'm a warrior, and I wear an open-faced galea on the battlefield. Because of this, my enemies will remember who defeated them.<br><br>This is my story.<br>\"","pt":"<br><br>Sou um guerreiro e uso uma gala de rosto aberto no campo de batalha. Por causa disso, meus inimigos se lembrarão de quem os derrotou.<br><br>Esta é a minha história.<br>\"","cat":""}
@@ -330,6 +349,7 @@
 {"hash":-5726548185264800626,"en":"Sharkmaw Cavern: You might starve tracking this karka.","pt":"Caverna Sharkmaw: Você pode morrer de fome rastreando este karka.","cat":""}
 {"hash":-5726243523174954162,"en":"Jump back, releasing a blast of wind that destroys incoming projectiles.","pt":"Dê um salto para trás, liberando uma rajada de vento que destrói os projéteis que se aproximam.","cat":""}
 {"hash":-5705852051683391218,"en":"Dance for Balthazar at the Altar of Balthazar, in his Temple in Orr.","pt":"Dança para Baltazar no altar de Baltazar, em seu templo em Orr.","cat":""}
+{"hash":-5696800460297537330,"en":"The Midnight Abyss","pt":"O Abismo da Meia-Noite","cat":""}
 {"hash":-5696083211692423986,"en":"Dokkaebi Warhorn Skin[s]","pt":"Skin Dokkaebi Warhorn[s]","cat":""}
 {"hash":-5686184301841560562,"en":"Defender's Mantle of DhuumT?","pt":"Manto do Defensor de DhuumT?","cat":""}
 {"hash":-5685148280296752562,"en":"Queen's Medal","pt":"Medalha da Rainha","cat":""}
@@ -381,6 +401,7 @@
 {"hash":-5289286615939318130,"en":"Mini Sabetha Available!","pt":"Mini Sabetha disponível!","cat":""}
 {"hash":-5282225382471574898,"en":"Cultural Armor - Heavy","pt":"Armadura Cultural - Pesada","cat":""}
 {"hash":-5273129657285727090,"en":"Great job! You unloc","pt":"Ótimo trabalho! Você desbloqueou","cat":""}
+{"hash":-5270483433044204786,"en":"Amid a ravaged island, a tree adapts and approaches eternity.QT","pt":"Em meio a uma ilha devastada, uma árvore se adapta e se aproxima da eternidade.","cat":""}
 {"hash":-5264804046262261682,"en":"Stoneward Halls","pt":"Salões Stoneward","cat":""}
 {"hash":-5263435143639665650,"en":"Complete the explorable paths in the Citadel of Flame at least 7 times to purchase.¨","pt":"Complete os caminhos exploráveis ​​na Cidadela da Chama pelo menos 7 vezes para comprar.","cat":""}
 {"hash":-5251002688751164338,"en":"The demon general has moved to another island! Give chase!","pt":"O general demônio se mudou para outra ilha! Persiga-o!","cat":""}
@@ -418,6 +439,7 @@
 {"hash":-4982835090869590770,"en":"Recipe[s]: Azure Dragon Slayer Short Bow","pt":"Receita[s]: Arco Curto Matador de Dragões Azure","cat":""}
 {"hash":-4974420474242945842,"en":"Fire Dodger","pt":"Esquivador de incêndio","cat":""}
 {"hash":-4957571150918031346,"en":"Fight on.","pt":"Continue a luta.","cat":""}
+{"hash":-4941836633039747058,"en":"Dainty Bee Wings Glider[s]","pt":"Planador Asas de Abelha Delicadas[s]","cat":""}
 {"hash":-4916087601212658034,"en":"Maces","pt":"Maças","cat":""}
 {"hash":-4912845446830770738,"en":"Shadow Chevalier Sword Skin[s]*A","pt":"Skin de Espada Cavaleiro Sombrio[s]*A","cat":""}
 {"hash":-4912133757398368178,"en":"Macao","pt":"Macau","cat":""}
@@ -460,6 +482,7 @@
 {"hash":-4527819143374945714,"en":"Brightcarved Breastplate (Level 60):","pt":"Peitoral com entalhes brilhantes (Nível 60):","cat":""}
 {"hash":-4516738014474838194,"en":"Locate your Practice Maintenance Oil and double click it. It will give you a buff, just like the regeneration boost we used earlier. If your class can use the short bow you just made, feel free to equip that now. If not, simply close this hint.","pt":"Localize o Óleo de Manutenção de Prática e clique duas vezes nele. Ele lhe dará um bônus, assim como o aumento de regeneração que usamos anteriormente. Se sua classe puder usar o arco curto que você acabou de criar, fique à vontade para equipá-lo agora. Caso contrário, simplesmente feche esta dica.","cat":""}
 {"hash":-4505906686045697714,"en":"%str1%%str2%Krait Recurve Bow%str3%%str4%","pt":"%str1%%str2%Arco Recurvo Krait%str3%%str4%","cat":""}
+{"hash":-4492821153974968562,"en":"Poisons • Immune to Poison • Knocks Back","pt":"Venenos • Imune a veneno • Derruba","cat":""}
 {"hash":-4480301017835135282,"en":"Bowl[s] of Eggplant Sautee.","pt":"Tigela[s] de berinjela salteada.","cat":""}
 {"hash":-4478758069886351922,"en":"My friend. My master of ages. My dearest Sidony.","pt":"Meu amigo. Meu mestre das eras. Meu querido Sidony.","cat":""}
 {"hash":-4476440765988703986,"en":"Available as a part of select appearance packs in the Black Lion Trading Company Gem Store.","pt":"Disponível como parte de pacotes de aparência selecionados na Loja de Gemas da Companhia de Comércio do Leão Negro.","cat":""}
@@ -509,6 +532,7 @@
 {"hash":-4110099814397047282,"en":"Raging Ricochet","pt":"Ricochete Furioso","cat":""}
 {"hash":-4087098733812449970,"en":"Empowered beehives will recharge your skills. Train the Lowland Kodan Mastery to use them.","pt":"Colmeias energizadas recarregarão suas habilidades. Treine a Maestria Kodan das Terras Baixas para usá-las.","cat":""}
 {"hash":-4085489238557935474,"en":"Dark Slash","pt":"Corte Sombrio","cat":""}
+{"hash":-4075658956066771122,"en":"Right is left, but next time it's wrong; in the courtyard you will remember its song.UA","pt":"A direita é esquerda, mas da próxima vez estará errada; no pátio você se lembrará de sua canção.UA","cat":""}
 {"hash":-4070874678041083634,"en":"Build Superior Trebuchet","pt":"Construa um trabuco superior","cat":""}
 {"hash":-4067345689092138610,"en":"Gain vigor when using a heal skill. Healing Spring grants vigor to affected allies.â","pt":"Ganhe vigor ao usar uma habilidade de cura. A Fonte de Cura concede vigor aos aliados afetados.","cat":""}
 {"hash":-4060344584022536050,"en":"Decade of Heroes: Dragonstorm","pt":"Década de Heróis: Tempestade de Dragões","cat":""}
@@ -525,6 +549,7 @@
 {"hash":-3949212458504812402,"en":"Gourmet Feast: Double-click to serve Mint Strawberry Cheesecakes to anyone nearby. Feast stays active for 5 minutes.","pt":"Banquete Gourmet: Clique duas vezes para servir Cheesecakes de Morango com Hortelã para qualquer pessoa por perto. O Banquete permanece ativo por 5 minutos.","cat":""}
 {"hash":-3948969954842919602,"en":"Frost Basin","pt":"Bacia de gelo","cat":"api"}
 {"hash":-3942628923615093490,"en":"Spirit[s] of the Perfected Sword","pt":"Espírito[s] da Espada Aperfeiçoada","cat":""}
+{"hash":-3934542282009643314,"en":"<c=#EF8CFF>Doern Velázquez</c><quote=183>: Inteligente. As torres de sinalização usam painéis mágicos para aumentar o brilho. Se invertêssemos a direção do painel e ajustássemos o encantamento, poderíamos amplificar o feixe.","pt":"<c=#EF8CFF>Doern Velázquez</c><quote=183>: Inteligente. As torres de sinalização utilizam painéis mágicos para aumentar o brilho. Se invertêssemos a direção do painel e ajustamos o encantamento, pensamos amplificar o feixe.","cat":""}
 {"hash":-3933352089100129330,"en":"%str1%%str2%Zenith Scroll%str3%%str4%","pt":"%str1%%str2%Pergaminho do Zênite%str3%%str4%","cat":""}
 {"hash":-3929215519155583858,"en":"Zhed's Leggings","pt":"Leggings da Zhed","cat":""}
 {"hash":-3927761607979522930,"en":"Raid Bounty: Kaineng Overlook","pt":"Recompensa de Incursão: Mirante de Kaineng","cat":""}
@@ -616,6 +641,7 @@
 {"hash":-3040133451883609330,"en":"Craft 10 items at a crafting station.","pt":"Produza 10 itens em uma estação de artesanato.","cat":"missao"}
 {"hash":-3023876849919148146,"en":"Used to craft Hardened Leather Helms.!K","pt":"Usado para fabricar elmos de couro endurecido.!K","cat":""}
 {"hash":-3009999094100486194,"en":"Icebreaker","pt":"Quebra-gelo","cat":"api"}
+{"hash":-2999295736471007922,"en":"Cryptic Clock: A perfectly functioning clock, except it's totally unclear what it's actually tracking. We made more, and they all synced up to the original automatically. Need to keep an eye on this one.","pt":"Relógio Enigmático: Um relógio que funciona perfeitamente, exceto pelo fato de que não está nada claro o que ele realmente está medindo. Fizemos mais alguns, e todos sincronizaram automaticamente com o original. Precisamos ficar de olho neste.","cat":""}
 {"hash":-2994514968597703474,"en":"Recipe[s]: Leopard's Bite (Level 20)","pt":"Receita[s]: Mordida de Leopardo (Nível 20)","cat":""}
 {"hash":-2993716848082721330,"en":"Looted junk items will automatically be turned into jade slivers. The quantity gained will fluctuate with the value of the junk item.","pt":"Os itens de sucata saqueados serão automaticamente transformados em lascas de jade. A quantidade obtida variará de acordo com o valor do item de sucata.","cat":""}
 {"hash":-2936303395783123570,"en":"Mad Memories","pt":"Memórias Loucas","cat":""}
@@ -634,10 +660,12 @@
 {"hash":-2806064997204719858,"en":"Defeat the Fire Elemental world boss or complete events in Metrica Province. Defeating the world boss completes this objective instantly.","pt":"Derrote o chefe mundial Elemental de Fogo ou complete eventos na Província de Metrica. Derrotar o chefe mundial completa este objetivo instantaneamente.","cat":""}
 {"hash":-2803897133094887666,"en":"Incident Report 116920","pt":"Relatório de Incidente 116920","cat":""}
 {"hash":-2802458787482825970,"en":"Tiki Totem Shield","pt":"Escudo Tiki Totem","cat":""}
+{"hash":-2802386058737351986,"en":"Arcane Brilliance","pt":"Brilho Arcano","cat":""}
 {"hash":-2790053387625956594,"en":"Your annual chance to pick your account-wide achievement rewards!  Double-click to open.","pt":"Sua chance anual de escolher suas recompensas de conquistas em toda a conta!  Clique duas vezes para abrir.","cat":""}
 {"hash":-2778084640577151922,"en":"With an Empty Hylek Flask in your inventory, mix all four ichors together to create the Ichor Alkahest.!I","pt":"Com um Frasco Hylek vazio no seu inventário, misture os quatro ícors para criar o Icor Alkahest!","cat":""}
 {"hash":-2776072203421857906,"en":"Confront the injured Scarlet.%?","pt":"Confrontar Scarlet, que está ferida.%?","cat":""}
 {"hash":-2775068937878858994,"en":"Flamewalker Hat[s]","pt":"Chapéu do Caminhante das Chamas[s]","cat":""}
+{"hash":-2773675079836152818,"en":"Veteran Risen Squire","pt":"Escudeiro Veterano Ressuscitado","cat":""}
 {"hash":-2754028927830027378,"en":"Restful Hammock Chair[s]","pt":"Cadeira de rede relaxante[s]","cat":""}
 {"hash":-2733777338030925490,"en":"The crystal is too unstable. Retreat to the entrance!","pt":"O cristal é muito instável. Recue para a entrada!","cat":""}
 {"hash":-2695415787499004722,"en":"This regional weapon box contains unique skins, dragonite ore, empyreal fragments, obsidian shards, mystic clovers, and testimonies of heroics.X","pt":"Esta caixa de armas regional contém visuais únicos, minério de dragonita, fragmentos empíreos, lascas de obsidiana, trevos místicos e testemunhos de heroísmo.","cat":""}
@@ -668,6 +696,7 @@
 {"hash":-2530006244398645042,"en":"Drop bundle","pt":"Pacote Drop","cat":""}
 {"hash":-2519601206413763506,"en":"Austral Mantle is now available!L","pt":"Austral Mantle já está disponível!","cat":""}
 {"hash":-2514270391710656178,"en":"An extremely fancy coin from the Furniture Proprietor in Super Adventure Box. Trade these for decorations in your guild hall.","pt":"Uma moeda extremamente elegante do Proprietário de Móveis na Caixa de Super Aventuras. Troque-as por decorações para o seu salão da guilda.","cat":""}
+{"hash":-2510002319504247922,"en":"Charr are aspects of the Crystal Dragon. And the norn...","pt":"Os charr são aspectos do Dragão de Cristal. E os norn...","cat":""}
 {"hash":-2499793314682464818,"en":"Vacuums the Blood of Jormag. Do not drink.HO","pt":"Suga o sangue de Jormag. Não beba.HO","cat":""}
 {"hash":-2497494770726117810,"en":"You are a hero to quaggans!","pt":"Você é um herói para os quaggans!","cat":""}
 {"hash":-2481673303806420274,"en":"Recipe[s]: Giftbringer's Greatbow","pt":"Receita[s]: Arco Grande do Giftbringer","cat":""}
@@ -679,6 +708,7 @@
 {"hash":-2401803449037733938,"en":"Open the final chest of the Celestial Challenge in Divinity's Reach. This achievement can be completed once a year.","pt":"Abra o último baú do Desafio Celestial em Divinity's Reach. Esta conquista pode ser concluída uma vez por ano.","cat":""}
 {"hash":-2400303886004912946,"en":"Master Brewer, Eldvin Monastery)I","pt":"Mestre Cervejeiro, Mosteiro de Eldvin)I","cat":""}
 {"hash":-2393009315173200690,"en":"Contains a rare or exotic piece of level 78-80 gear for necromancers. Double-click to open.","pt":"Contém um item raro ou exótico de nível 78-80 para necromantes. Clique duas vezes para abrir.","cat":""}
+{"hash":-2387329413591183538,"en":"The Tyrant's Justification","pt":"A Justificação do Tirano","cat":""}
 {"hash":-2380364223176984434,"en":"Ruins of Orr Weapon Skins Box[pl:\"Boxes\"]l","pt":"Caixa de Skins de Armas das Ruínas de Orr[pl:\"Caixas\"]l","cat":""}
 {"hash":-2372696385570600306,"en":"Double-click to apply this look to any other longbow.B","pt":"Clique duas vezes para aplicar este visual a qualquer outro arco longo.","cat":""}
 {"hash":-2370762017991978162,"en":"Recipe[s]: Giver's Mithril Imbued Inscriptionh","pt":"Receita[s]: Inscrição Imbuída de Mithril do Doador","cat":""}
@@ -698,6 +728,7 @@
 {"hash":-2268585267366964658,"en":"Bring Blopp lush kelp, defeat Inquest, neutralize poisonous ampoules, and defeat crazed hylek.","pt":"Leve algas exuberantes para Blopp, derrote a Inquisição, neutralize as ampolas venenosas e derrote os hyleks enlouquecidos.","cat":""}
 {"hash":-2253479578909509234,"en":"Bottle of Surprise (Filled)","pt":"Garrafa Surpresa (Cheia)","cat":""}
 {"hash":-2251966526028532082,"en":"Scholar Darkpaw is grateful for your help.","pt":"O estudioso Darkpaw agradece sua ajuda.","cat":""}
+{"hash":-2246837109107986418,"en":"You cannot equip or unequip at this moment.","pt":"Você não pode equipar ou desequipar neste momento.","cat":""}
 {"hash":-2229566758662167090,"en":"These upgrades make the defenses of your tower stronger.","pt":"Essas melhorias fortalecem as defesas da sua torre.","cat":""}
 {"hash":-2219215262318982962,"en":"Coins are used to create high-level weapons at the Mystic Forge in Lion's Arch.","pt":"As moedas são usadas para criar armas de alto nível na Forja Mística em Arco de Leão.","cat":""}
 {"hash":-2216429645134152050,"en":"Used in the crafting of armor with +Toughness and +Healing Power.","pt":"Utilizado na fabricação de armaduras com +Resistência e +Poder de Cura.","cat":""}
@@ -744,6 +775,7 @@
 {"hash":-1899766168924545842,"en":"Stonecleaver's Artifact","pt":"Artefato do Quebra-Pedras","cat":""}
 {"hash":-1882357498002310898,"en":"%str1%%str2%Dark Asuran Sword%str3%%str4%","pt":"%str1%%str2%Espada Asura Negra%str3%%str4%","cat":""}
 {"hash":-1878802376310296306,"en":"Mohair Dye[s]","pt":"Tintura de Mohair[s]","cat":""}
+{"hash":-1868636373204000498,"en":"Secrets of the Obscure Season","pt":"Segredos da Temporada Obscura","cat":"ui"}
 {"hash":-1854995318532433266,"en":"Their rivals, the Vasburgs, bright swords they do wield.","pt":"Seus rivais, os Vasburgos, empunham espadas brilhantes.","cat":""}
 {"hash":-1847455290165683058,"en":"Spectral Hand of the Market","pt":"Mão Espectral do Mercado","cat":""}
 {"hash":-1804451656408198450,"en":"Zephyrite Rescue Pack[s]","pt":"Pacote de Resgate Zephyrite[s]","cat":""}
@@ -779,6 +811,7 @@
 {"hash":-1498956570880546930,"en":"Dominator Scepter Skin[s]","pt":"Pele do Cetro Dominador[s]","cat":""}
 {"hash":-1488994218091468402,"en":"Garden of the Gods Page 05[s]","pt":"Jardim dos Deuses Página 05[s]","cat":""}
 {"hash":-1481427340054065458,"en":"Ancient Wood Logging Node[s]","pt":"Nó antigo de extração de madeira[s]","cat":""}
+{"hash":-1480970257241997234,"en":"Adopt a new version of your mounts.QG","pt":"Adote uma nova versão de suas montagens.QG","cat":""}
 {"hash":-1467643016077188082,"en":"Plant explosives on the dredge supplies.","pt":"Plante explosivos nos suprimentos da draga.","cat":""}
 {"hash":-1437883444086123442,"en":"Note C","pt":"Nota C","cat":""}
 {"hash":-1414308967593265010,"en":"Add hard logs as a possible output from the workshop's lumber synthesizer.x","pt":"Adicione toras de madeira como uma possível saída do sintetizador de madeira da oficina.x","cat":""}
@@ -815,6 +848,7 @@
 {"hash":-1005155245330777522,"en":"You burn your foes when you critically attack.©?","pt":"Você queima seus inimigos quando realiza um ataque crítico.©?","cat":""}
 {"hash":-998168274377882226,"en":"Complete the Sorrow's Embrace story mode to purchase.¬","pt":"Conclua o modo história Abraço da Dor para comprar.","cat":""}
 {"hash":-994522466907764978,"en":"Used to craft Axes and Maces.@","pt":"Usado para fabricar machados e maças.","cat":""}
+{"hash":-964641679646722802,"en":"When in an updraft or a ley line, you can break out of it by using the skimmer's Barrel Roll engage skill.JD","pt":"Quando estiver em uma corrente ascendente ou em uma linha ley, você pode escapar usando a habilidade de engajamento Giro de Barril do skimmer.","cat":""}
 {"hash":-956643473085196914,"en":"Refined from small amounts of wool, cotton, linen, and silk weaving thread.","pt":"Refinado a partir de pequenas quantidades de fios de lã, algodão, linho e seda.","cat":""}
 {"hash":-937097344752472818,"en":"\"It's a great shame that Serentine's betrayal went unnoticed for so long. You've restored the reputation of the Seraph, and for that I'm sincerely grateful.\" Double-click to gain 50 luck.","pt":"\"É uma grande pena que a traição de Serentine tenha passado despercebida por tanto tempo. Você restaurou a reputação do Serafim, e por isso sou sinceramente grato.\" Clique duas vezes para ganhar 50 de sorte.","cat":""}
 {"hash":-914924510543150642,"en":"Convergence Challenge Mode—Umbriel: Gold","pt":"Modo Desafio de Convergência — Umbriel: Ouro","cat":"ui"}
@@ -828,9 +862,11 @@
 {"hash":-870112545121650226,"en":"Progress to Tier 5:","pt":"Progressão para o Nível 5:","cat":""}
 {"hash":-853428316538025842,"en":"%str1%%str2%Extremis Light Hood%str3%%str4%","pt":"%str1%%str2%Capuz Leve Extremis%str3%%str4%","cat":""}
 {"hash":-831707131652138738,"en":"Keepsake Longbow Skin[s]","pt":"Pele de Arco Longo de Lembrança[s]","cat":""}
+{"hash":-828456145447698162,"en":"- Just as bonded journeykin do, wild journeykin respond well to being spoken to. Keep your voice low, soft, and calm during your initial interactions.","pt":"Assim como os journeykins que têm laços afetivos, os journeykins selvagens respondem bem quando se fala com eles. Mantenha a voz baixa, suave e calma durante as interações iniciais.","cat":""}
 {"hash":-826212316039298354,"en":"Basic Mithril Daysword Requisition[s]","pt":"Requisição de Espada Diurna Básica de Mithril[s]","cat":""}
 {"hash":-823103140790431090,"en":"Lunar Astrolabe Axe Skin[s]","pt":"Pele de Machado Astrolábio Lunar[s]","cat":""}
 {"hash":-811514428316199090,"en":"Log-in Rewards: Upgrade your account with a Guild Wars 2 expansion to earn Log-in Rewards.","pt":"Recompensas de login: Atualize sua conta com uma expansão de Guild Wars 2 para ganhar recompensas de login.","cat":""}
+{"hash":-809929345379989426,"en":"Activate guild missions.","pt":"Ative as missões da guilda.","cat":""}
 {"hash":-808948715396633010,"en":"Chaos Armor","pt":"Armadura do Caos","cat":""}
 {"hash":-804085369219855282,"en":"Purifying Blast","pt":"Explosão Purificadora","cat":""}
 {"hash":-802470848248891378,"en":"Enervating Punch","pt":"Soco Revigorante","cat":""}
@@ -866,12 +902,15 @@
 {"hash":-523395592264686194,"en":"Each dye box contains one random dye in the green hue spectrum. These dyes can be unlocked for unlimited use by all characters or recycled in the Mystic Forge.","pt":"Cada caixa de corantes contém um corante aleatório no espectro de tons de verde. Esses corantes podem ser desbloqueados para uso ilimitado por todos os personagens ou reciclados na Forja Mística.","cat":""}
 {"hash":-517473898176279602,"en":"Track[pl:\"Copies of Track\"] 46: Champion of Primordus","pt":"Faixa[pl:\"Cópias da Faixa\"] 46: Campeão de Primordus","cat":""}
 {"hash":-496997234912156402,"en":"Defeat the Mark II golem in Mount Maelstrom.)A","pt":"Derrote o golem Mark II no Monte Maelstrom.)A","cat":""}
+{"hash":-490880945652995954,"en":"of the Engineer","pt":"do Engenheiro","cat":""}
 {"hash":-485096209616260530,"en":"Hello, Explorer! I'll never get tired of calling you that, and I need to do it now before you get promoted. Anyway, we've got a mission! A large army of crystallized creatures is gathering in the Brand, and the Priory wants us to investigate. Meet me at Agrak Kraal and we'll see what the ogres there know about it. See you there, —Magister Sieran","pt":"Olá, Explorador! Nunca me cansarei de te chamar assim, e preciso fazer isso agora antes que você seja promovido. Enfim, temos uma missão! Um grande exército de criaturas cristalizadas está se reunindo na Marca, e o Priorado quer que investiguemos. Encontre-me em Agrak Kraal e veremos o que os ogros de lá sabem sobre isso. Até lá, —Magister Sieran","cat":""}
 {"hash":-483098674755720050,"en":"Caudecus's Mask Box[pl:\"Boxes\"]","pt":"Caixa de Máscaras de Caudecus[pl:\"Caixas\"]","cat":""}
 {"hash":-476706086913271410,"en":"Temporarily alive.","pt":"Temporariamente vivo.","cat":""}
+{"hash":-461311518928108850,"en":"Combat Tonic: Become one with the wilds of Janthir and transform into a bearkin. Contains different looks.","pt":"Tônico de Combate: Torne-se um com a natureza selvagem de Janthir e transforme-se em um urso-pardo. Contém diferentes visuais.","cat":""}
 {"hash":-446275722045456818,"en":"Elite Employee","pt":"Funcionário de Elite","cat":""}
 {"hash":-432035757301678770,"en":"66%% Chance to Steal Life on Critical Hit +70 Precision +15%% Experience from Kills","pt":"66%% Chance de Roubar Vida em Acerto Crítico +70 Precisão +15%% de Experiência por Abates","cat":""}
 {"hash":-431027674790199474,"en":"Ossa's Footwear","pt":"Calçados Ossa","cat":""}
+{"hash":-430863082375746674,"en":"Complete the Forge Guard's Armor collection.?A","pt":"Complete a coleção de armaduras da Guarda da Forja.","cat":""}
 {"hash":-412502569265529714,"en":"%str1%%str2%Slumbering Suffused Obsidian Medium Leggings%str3%%str4%Q?","pt":"%str1%%str2%Calças Médias de Obsidiana Sufocada Adormecida%str3%%str4%Q?","cat":""}
 {"hash":-407043277283630386,"en":"The Pact fought off a punishing nightlong assault by the Mordrem and holds firm in the light of a new day.","pt":"O Pacto resistiu a um ataque devastador que durou a noite toda, perpetrado pelos Mordrem, e se mantém firme à luz de um novo dia.","cat":""}
 {"hash":-405639990648611634,"en":"Recipe[s]: Zealot's Pearl Blunderbuss","pt":"Receita[s]: Peitoral de Pérolas do Zelote","cat":""}
@@ -887,6 +926,7 @@
 {"hash":-338705051579940722,"en":"Summon a Ranger henchman to aid you in combat, complete with a trusty Black Widow pet. Equipped with Ranger longbow skills.","pt":"Invoque um capanga Ranger para ajudá-lo em combate, acompanhado de uma fiel Viúva Negra de estimação. Equipado com as habilidades de arco longo do Ranger.","cat":""}
 {"hash":-337372117239970866,"en":"Collect 500 Kryptis Essences during Convergences","pt":"Colete 500 Essências de Kryptis durante as Convergências.","cat":""}
 {"hash":-325561556092652466,"en":"You are currently in a squad and are trying to post in an LFG category that is intended for parties. You must leave your squad before posting in this category..I","pt":"Você está atualmente em um esquadrão e está tentando publicar em uma categoria de busca de grupo destinada a grupos. Você precisa sair do seu esquadrão antes de publicar nesta categoria.","cat":""}
+{"hash":-325241162338991026,"en":"Guild Merits Earned: %num1%","pt":"Méritos da Guilda Obtidos: %num1%","cat":""}
 {"hash":-310388881587445426,"en":"%str1% hit %str2% for %num1% damage using %str3%. GLANCING BLOW!","pt":"%str1% atingiu %str2% causando %num1% de dano usando %str3%. GOLPE DE LAPIDAÇÃO!","cat":""}
 {"hash":-306800780846293618,"en":"Scarlet Dye[s]","pt":"Corante escarlate[s]","cat":""}
 {"hash":-296856360621752882,"en":"Minor Sigil[s] of Bloodlust","pt":"Sigilo Menor[s] de Sede de Sangue","cat":""}
@@ -921,6 +961,7 @@
 {"hash":12592875199446542,"en":"Welcome to Tyria, %str1%!  Attached to this message you will find a token of our appreciation for your decision to embark on your journey across Tyria.  This is an accessory. Up to two accessories can be equipped at once, and each one offers a variety of bonuses that will help you survive the many challenges you will face across Tyria.  Once you accept this gift from this message, you can double-click this item from your inventory to equip it.  You can see all of your currently equipped gear by visiting the Equipment tab on the Hero panel.  Be sure to check back tomorrow for another gift to help you in your adventures!  —ArenaNet","pt":"Bem-vindo(a) a Tyria, %str1%!  Anexado a esta mensagem, você encontrará um símbolo de nossa gratidão por sua decisão de embarcar em sua jornada por Tyria.  Este é um acessório. Até dois acessórios podem ser equipados simultaneamente, e cada um oferece uma variedade de bônus que o ajudarão a sobreviver aos muitos desafios que você enfrentará em Tyria.  Após aceitar este presente desta mensagem, você pode clicar duas vezes neste item em seu inventário para equipá-lo.  Você pode ver todos os seus equipamentos atuais visitando a aba Equipamento no painel do Herói.  Não se esqueça de voltar amanhã para conferir outro presente que o ajudará em suas aventuras!  —ArenaNet","cat":""}
 {"hash":17004831748033550,"en":"Convergence Challenge Mode—Sorrow: Gold","pt":"Modo Desafio de Convergência — Tristeza: Ouro","cat":"ui"}
 {"hash":30087515350579406,"en":"Chromatic Assassin Longbow Skin[s]>","pt":"Skin de Arco Longo Assassino Cromático[s]>","cat":""}
+{"hash":30437724523514254,"en":"%str1%%str2%Alliance Field Operative's Medium Jacket%str3%%str4%","pt":"%str1%%str2%Jaqueta Média do Operador de Campo da Aliança%str3%%str4%","cat":""}
 {"hash":33752899981149390,"en":"War Machine Staff Skin[s]","pt":"Skin de Cajado do Máquina de Guerra[s]","cat":""}
 {"hash":40520728499946766,"en":"Chest 2","pt":"Peito 2","cat":""}
 {"hash":59351832611724558,"en":"Defeat an iboga that wanders in Bjorn Thicket.","pt":"Derrote um iboga que vagueia pelo Bosque de Bjorn.","cat":""}
@@ -934,6 +975,7 @@
 {"hash":110143219097548174,"en":"This plaque was placed by the Ministry of Archives to improve education efforts following the collapse of the Ministry of Purity.","pt":"Esta placa foi colocada pelo Ministério dos Arquivos para aprimorar os esforços educacionais após o colapso do Ministério da Pureza.","cat":""}
 {"hash":111525935650069070,"en":"Double-click to feed this tasty treat to your roller beetle.","pt":"Clique duas vezes para alimentar seu besouro-rola com essa guloseima saborosa.","cat":""}
 {"hash":115396861041424910,"en":"Smash the ground with your radiant hammer, dazing nearby foes and granting boons to nearby allies. Gain light aura if this skill finishes a combo.","pt":"Esmague o chão com seu martelo radiante, atordoando inimigos próximos e concedendo benefícios a aliados próximos. Ganhe uma aura de luz se esta habilidade finalizar um combo.","cat":""}
+{"hash":116342632165532686,"en":"Commander,  I received word on Vloxx. We are pleased, for the most part. I'll fill you in when you visit.  Speaking of which, I'd appreciate it if you'd come by Rata Sum and sign some paperwork—I'd love to reduce some of this bureaucratic nonsense, but it's early days, and I'm not the official high councillor just yet!  There's no need to rush straight here—you've earned more than a little leisure time! Just stop by when you have a moment to scribble your name on a few dozen papers. In quadruplicate.  —Ludo","pt":"Comandante,  Recebi notícias sobre Vloxx. Estamos satisfeitos, em geral. Contarei tudo quando você vier.  A propósito, agradeceria se você viesse a Rata Sum e assinasse alguns papéis — adoraria reduzir um pouco dessa burocracia sem sentido, mas ainda é cedo, e eu ainda não sou o conselheiro supremo oficial!  Não precisa vir correndo — você merece um tempinho livre! Apareça quando tiver um momento para rabiscar seu nome em algumas dezenas de papéis. Em quatro vias.  —Ludo","cat":""}
 {"hash":118632233902295822,"en":"Queensdale Academy Outfit[s]","pt":"Uniforme da Academia Queensdale[s]","cat":""}
 {"hash":134356541698512078,"en":"%str1%%str2%Slumbering Lightborne Shield%str3%%str4%","pt":"%str1%%str2%Escudo Adormecido da Luz%str3%%str4%","cat":""}
 {"hash":140608756783751054,"en":"Detonation","pt":"Detonação","cat":""}
@@ -958,6 +1000,7 @@
 {"hash":301588163851599310,"en":"This item cannot be used while airborne.","pt":"Este item não pode ser usado durante o voo.","cat":""}
 {"hash":323940856034894862,"en":"Siphon health from your foe.è","pt":"Roube a saúde do seu inimigo.","cat":""}
 {"hash":326691909877332878,"en":"Precise WvW Infusion[s]","pt":"Infusão WvW precisa[s]","cat":""}
+{"hash":340305936680548366,"en":"Kill everything.","pt":"Mate tudo.","cat":"missao"}
 {"hash":341792229430809358,"en":"%str1%%str2%Ceremonial Dagger%str3%%str4%","pt":"%str1%%str2%Adaga Cerimonial%str3%%str4%","cat":""}
 {"hash":358822749990187406,"en":"Bring an Anthology of Heroes to the defeat of the Megadestroyer in Mount Maelstrom.","pt":"Traga uma antologia de heróis para a derrota do Megadestruidor no Monte Maelstrom.","cat":""}
 {"hash":387092890055783886,"en":"Have the item in your inventory or complete the achievement Memorabilia. This achievement is unlocked after speaking to Sonu in Sun's Refuge and accepting their request.","pt":"Tenha o item no seu inventário ou complete a conquista Memorabilia. Esta conquista é desbloqueada após falar com Sonu no Refúgio do Sol e aceitar o pedido dele.","cat":""}
@@ -1004,6 +1047,7 @@
 {"hash":802542275360560654,"en":"Fire three ice shards at your foe. C","pt":"Dispare três estilhaços de gelo contra seu inimigo. C","cat":""}
 {"hash":812398571254370126,"en":"Bagoo Cave","pt":"Caverna Bagoo","cat":""}
 {"hash":812916191748577998,"en":"Breaking the Bank: Vault 1","pt":"Quebrando a Banca: Cofre 1","cat":""}
+{"hash":827226525656109838,"en":"Unlock the ability to use new adept crafting recipes. Gain the ability to purchase legendary components from Deft Lahar..?","pt":"Desbloqueie a habilidade de usar novas receitas de criação de nível avançado. Obtenha a habilidade de comprar componentes lendários de Deft Lahar...?","cat":""}
 {"hash":831505998700251982,"en":"The Unseen Ones are a lie. I'll be struck down for writing such words, but it's the final truth I know. I don't know if they deceived Saul or if he was in on the prank, but this entire ordeal wasn't in the name of salvation—we will get nothing for the blood we've spilled. Not that the twins care about that, of course; they enjoy the sport.","pt":"Os Seres Invisíveis são uma mentira. Serei punido por escrever tais palavras, mas é a verdade final que conheço. Não sei se enganaram Saul ou se ele estava envolvido na brincadeira, mas toda essa provação não foi em nome da salvação — não receberemos nada pelo sangue que derramamos. Não que os gêmeos se importem com isso, é claro; eles se divertem com a situação.","cat":""}
 {"hash":832679651166014670,"en":"Greetings, Commander Landon!","pt":"Saudações, Comandante Landon!","cat":""}
 {"hash":834104389876173902,"en":"Soup Feast: Double-click to set out a Pot of Poultry and Leek Soup to share with anyone in the area. Pot stays active for 5 minutes.D","pt":"Festa da Sopa: Clique duas vezes para preparar uma Panela de Sopa de Frango com Alho-poró para compartilhar com quem estiver por perto. A panela permanece ativa por 5 minutos.","cat":""}
@@ -1019,6 +1063,7 @@
 {"hash":957257882103577614,"en":"Head this way to discover %str1%.M?","pt":"Siga por aqui para descobrir %str1%.M?","cat":""}
 {"hash":963361911603511438,"en":"Boneskinner's Rib","pt":"Costela do Desossador","cat":""}
 {"hash":972700523387311566,"en":"Firework Axe","pt":"Machado de fogos de artifício","cat":""}
+{"hash":973330183335519438,"en":"You have successfully thwarted Joko's ambush!\"","pt":"Você frustrou com sucesso a emboscada de Joko!","cat":""}
 {"hash":975013437375415502,"en":"Complete the explorable paths in the Citadel of Flame at least 5 times to purchase.t","pt":"Complete os caminhos exploráveis ​​na Cidadela da Chama pelo menos 5 vezes para comprar.","cat":""}
 {"hash":981224207367647502,"en":"Desert King Focus Skin[s]PC","pt":"Skin de foco Rei do Deserto[s]PC","cat":""}
 {"hash":981350210261822094,"en":"%str1%%str2%Wolfborn Longbow%str3%%str4%","pt":"%str1%%str2%Arco Longo Nascido do Lobo%str3%%str4%","cat":""}
@@ -1036,6 +1081,7 @@
 {"hash":1084072563379589710,"en":"Honeycomb-Covered Gear Bag[s]","pt":"Bolsa para equipamentos revestida com estrutura em favo de mel[s]","cat":""}
 {"hash":1101406404422854350,"en":"Summon a Thief henchman to aid you in combat. Equipped with Thief dual pistol skills.","pt":"Invoque um capanga Ladrão para ajudá-lo em combate. Equipado com as habilidades de pistola dupla de Ladrão.","cat":""}
 {"hash":1108030766890488334,"en":"Contains story from Season 1 of Living World.RI","pt":"Contém história da 1ª temporada de Living World.RI","cat":""}
+{"hash":1119615611435899342,"en":"Honor of the Waves Waypoint","pt":"Ponto de referência Honor of the Waves","cat":""}
 {"hash":1131772572163018830,"en":"Swim to the bottom of Flooded Castavall in Bloodtide Coast.¨","pt":"Nade até o fundo do Castavall inundado na Costa da Maré de Sangue.","cat":""}
 {"hash":1140184707141516814,"en":"Return these to Admiral Clarinda Demard at Forvar's Landing.","pt":"Devolva estes documentos à Almirante Clarinda Demard em Forvar's Landing.","cat":""}
 {"hash":1147059006655264974,"en":"Fang[s]","pt":"Presa[s]","cat":"api"}
@@ -1106,8 +1152,10 @@
 {"hash":1744976979068459534,"en":"<c=#FDA500>Luminous Arc</c>","pt":"<c=#FDA500>Arco Luminoso</c>","cat":""}
 {"hash":1761705351021355918,"en":"%str1%%str2%Scientific Axe%str3%%str4%","pt":"%str1%%str2%Machado Científico%str3%%str4%","cat":""}
 {"hash":1767020082313151758,"en":"Harpoon Shot","pt":"Tiro de arpão","cat":""}
+{"hash":1780712589604767054,"en":"Grand Colonnade","pt":"Grande Colunata","cat":""}
 {"hash":1801484534915741134,"en":"Blur","pt":"Borrão","cat":""}
 {"hash":1821590261345286222,"en":"Deluxe Burger[s]","pt":"Hambúrguer Deluxe[s]","cat":""}
+{"hash":1823227347578753742,"en":"It will continue creating calibrated essence without enemy disruption.","pt":"Continuará criando essência calibrada sem interferência do inimigo.","cat":""}
 {"hash":1837828630467193870,"en":"Lair of the Coil","pt":"Covil da Bobina","cat":""}
 {"hash":1839025582699163598,"en":"Surveillance order signed by Minister Li Ha-Eung.  Madam Joon is the owner of Xunlai Jade, formerly known as the Xunlai Guild. She shares a blood relation to the current emperor of Cantha, Empress Ihn. The valuation of Xunlai Jade's assets are estimated to be about 3 billion gold across all holdings in Shing Jea, New Kaineng, and the Jade Sea.  The company was investigated last year for illegal dumping of dangerous or hazardous materials in Echovald, but the case was closed when Madam Joon settled with the Imperial Court for an undisclosed amount. Neither Joon nor Xunlai Jade have been officially indicted with any charges.","pt":"Ordem de vigilância assinada pelo Ministro Li Ha-Eung.  A senhora Joon é proprietária da Xunlai Jade, anteriormente conhecida como Guilda Xunlai. Ela tem parentesco consanguíneo com a atual imperatriz de Cantha, Imperatriz Ihn. O valor dos ativos da Xunlai Jade é estimado em cerca de 3 bilhões de ouro em todas as suas propriedades em Shing Jea, Nova Kaineng e no Mar de Jade.  A empresa foi investigada no ano passado por descarte ilegal de materiais perigosos ou nocivos em Echovald, mas o caso foi encerrado quando a senhora Joon fez um acordo com a Corte Imperial por um valor não divulgado. Nem Joon nem a Xunlai Jade foram oficialmente indiciadas por quaisquer acusações.","cat":""}
 {"hash":1841363203261339278,"en":"Quickly dash toward your foe and then shadowstep to deliver a debilitating attack that immobilizes your enemies.","pt":"Avance rapidamente em direção ao seu inimigo e, em seguida, use o Passo Sombrio para desferir um ataque debilitante que imobiliza seus oponentes.","cat":""}
@@ -1120,6 +1168,7 @@
 {"hash":1932630802385792974,"en":"Ancient Grothmar Coin #10","pt":"Moeda antiga de Grothmar nº 10","cat":""}
 {"hash":1940556211637850894,"en":"Fabled Revered","pt":"Lendário Reverenciado","cat":""}
 {"hash":1950479712389398094,"en":"%str1%%str2%Mithril Hammer%str3%%str4%","pt":"%str1%%str2%Martelo de Mithril%str3%%str4%","cat":""}
+{"hash":1977340636425034958,"en":"The tectonic thumper is irreparably damaged and nonfunctional. Stoic Alder's tale has taken an unexpected turn for the worse. You will be returned to Harvest Den soon.","pt":"O detonador tectônico está irreparavelmente danificado e inoperante. A história de Stoic Alder tomou um rumo inesperado para pior. Você retornará à Toca da Colheita em breve.","cat":""}
 {"hash":1980174206697856974,"en":"Crystal Desert Fishing Reward[s]","pt":"Recompensa de Pesca no Deserto de Cristal[s]","cat":""}
 {"hash":1986747280987897806,"en":"Return to the flight path.","pt":"Retorne à rota de voo.","cat":""}
 {"hash":1989505697783921678,"en":"Tenacious Defense","pt":"Defesa Tenaz","cat":""}
@@ -1130,6 +1179,7 @@
 {"hash":2024488705556256718,"en":"%str1%%str2%Chromatic Resin Rifle%str3%%str4%","pt":"%str1%%str2%Rifle de resina cromática%str3%%str4%","cat":""}
 {"hash":2046579344846235086,"en":"Dance","pt":"Dança","cat":""}
 {"hash":2058445125753952014,"en":"Bell Choir Main HandH?","pt":"Coral de Sinos Principal HandH?","cat":""}
+{"hash":2066828185587253966,"en":"And here I thought this camp would never run smoothly. The lowlanders have come to this place from time to time to hunt, but never have we used it as a base of operations. We're very much in your debt, Wayfinder.","pt":"E eu que pensava que este acampamento nunca funcionaria bem. Os habitantes das terras baixas vêm a este lugar de vez em quando para caçar, mas nunca o usamos como base de operações. Estamos muito em dívida com você, Wayfinder.","cat":""}
 {"hash":2068198696117916430,"en":"Recipe[s]: Verata's Cloth Breather","pt":"Receita[s]: Respirador de tecido de Verata","cat":""}
 {"hash":2068453565003477134,"en":"In Seitung Province, defeat Tae-Sung and stop him from harming the spirits.","pt":"Na província de Seitung, derrote Tae-Sung e impeça-o de prejudicar os espíritos.","cat":""}
 {"hash":2071775216198151310,"en":"Adorned Dirk","pt":"Adaga Adornada","cat":""}
@@ -1145,6 +1195,7 @@
 {"hash":2163354107129552782,"en":"6. Seek out the wayward wisp. Whenever you're close, use your warclaw's sniff to reveal the wisp.","pt":"6. Procure o espírito perdido. Sempre que estiver perto, use o faro do seu warclaw para revelar o espírito.","cat":""}
 {"hash":2164937391284339406,"en":"Lunatic Villager Gear","pt":"Equipamento de Aldeão Lunático","cat":""}
 {"hash":2175433401008555790,"en":"Shieldbluff Waypoint","pt":"Ponto de passagem de Shieldbluff","cat":""}
+{"hash":2183584440473421326,"en":"Used to make a Gift of Stormy Skies.","pt":"Usado para fazer um Presente de Céus Tempestuosos.","cat":""}
 {"hash":2189939198153036622,"en":"Deldrimor<br>Front","pt":"Deldrimor<br>Frente","cat":""}
 {"hash":2199051096427134094,"en":"4. The Head of the Snake","pt":"4. A Cabeça da Serpente","cat":""}
 {"hash":2201637307419729806,"en":"Recipe[s]: Scramasax (Level 20)","pt":"Receita[s]: Scramasax (Nível 20)","cat":""}
@@ -1175,6 +1226,7 @@
 {"hash":2422080402752027918,"en":"Obtained from chests inside Abaddon's Reliquary.","pt":"Obtido em baús dentro do Relicário de Abaddon.","cat":""}
 {"hash":2431632102745798542,"en":"Sentient Singularity","pt":"Singularidade Senciente","cat":""}
 {"hash":2455272017209141262,"en":"The Twin's Table","pt":"A Mesa dos Gêmeos","cat":""}
+{"hash":2461513632233163982,"en":"Unlocks the Mech Command skill Crisis Zone. When you or your mech apply barrier, also grant a boon to the affected target. Your mech gains a greater percentage of your own concentration and healing power stats.","pt":"Desbloqueia a habilidade de Comando de Mech Zona de Crise. Quando você ou seu mech aplicam uma barreira, também concede uma vantagem ao alvo afetado. Seu mech recebe uma porcentagem maior dos seus atributos de concentração e poder de cura.","cat":""}
 {"hash":2463940926287502478,"en":"Equipment Template 5","pt":"Modelo de equipamento 5","cat":""}
 {"hash":2470104590171503182,"en":"You helped Queldip.","pt":"Você ajudou Queldip.","cat":""}
 {"hash":2474844441455111374,"en":"View Achievements","pt":"Ver Conquistas","cat":""}
@@ -1193,10 +1245,12 @@
 {"hash":2591000871337699022,"en":"(Annual) Winner's Circle","pt":"Círculo dos Vencedores (Anual)","cat":""}
 {"hash":2606725090686867598,"en":"Rest in Peace","pt":"Descanse em paz.","cat":""}
 {"hash":2629701443004512718,"en":"It'll be okay.","pt":"Vai ficar tudo bem.","cat":""}
+{"hash":2637495240260752206,"en":"Jump through a seer orb to return to normal.","pt":"Atravesse um orbe vidente para voltar ao normal.","cat":""}
 {"hash":2638911610374932494,"en":"Purchase catapult parts from the yellow catmander in Desert Borderlands.","pt":"Compre peças de catapulta do catapultador amarelo nas Terras Fronteiriças do Deserto.","cat":""}
 {"hash":2644342480633202382,"en":"Event ends in: %str1%%?","pt":"O evento termina em: %str1%%?","cat":""}
 {"hash":2647607101169200910,"en":"+9%% Damage vs. Outlaws -8%% Damage from Outlaws +10%% Experience from Kills","pt":"+9%% Dano contra Foras da Lei -8%% Dano de Foras da Lei +10%% Experiência por Abates","cat":""}
 {"hash":2649537585372002766,"en":"Until you permanently unlock the skyscale, you can only use this mount while in Guild Wars 2: Secrets of the Obscure explorable zones.:G","pt":"Até desbloquear permanentemente a escama celeste, você só poderá usar esta montaria nas zonas exploráveis ​​de Guild Wars 2: Segredos do Obscuro.","cat":""}
+{"hash":2657052163896249358,"en":"A book of homestead decoration recipes needed to craft pillars..L","pt":"Um livro de receitas de decoração para casas de campo, necessário para construir pilares...L","cat":""}
 {"hash":2666002079325242510,"en":"Feed from Corruption","pt":"Alimentando-se da Corrupção","cat":""}
 {"hash":2689121036148624846,"en":"Recipe[s]: Superior Sigil of Momentum","pt":"Receita[s]: Sigilo Superior do Impulso","cat":""}
 {"hash":2695442973768454734,"en":"Chromatic Resin Scepter Skin[s]","pt":"Pele de Cetro de Resina Cromática[s]","cat":""}
@@ -1231,8 +1285,10 @@
 {"hash":2991407034666628174,"en":"Vital Bronze Plated Inscription[s]","pt":"Inscrição Vital Revestida de Bronze[s]","cat":""}
 {"hash":2996706397627388302,"en":"Feast[s] of Chickpea Frittersú","pt":"Festa[s] de Bolinhos de Grão-de-Bico","cat":""}
 {"hash":3011614776879574414,"en":"Norn Staff","pt":"Equipe Norn","cat":""}
+{"hash":3015951687637229262,"en":"Field Report from the Ash Legion","pt":"Relatório de Campo da Legião das Cinzas","cat":""}
 {"hash":3049259434209562062,"en":"Commander %str1%,  Thanks to coordination with Delaqua Investigations, the paperwork involving...well, everything that happened on your big trip here has mostly been handled. Mostly. But we've still got grumblings from various ministry departments whose feathers were ruffled, and it would be a big help if you could drop by. Nothing to sign; just a few appearances so that MinSec can remind certain parties what an important VIP the commander is.  It's not my business, but Min would really appreciate it. Which means it is my business a bit, and I'd take it as a big favor. Let's meet up in Arborstone.  —Rama","pt":"Comandante %str1%,  Graças à coordenação com a Delaqua Investigations, a papelada envolvendo... bem, tudo o que aconteceu em sua grande viagem para cá foi praticamente resolvida. Quase. Mas ainda temos reclamações de vários departamentos do ministério que ficaram incomodados, e seria de grande ajuda se o senhor pudesse dar uma passada por aqui. Nada para assinar; apenas algumas aparições para que o MinSec possa lembrar a certas pessoas o quão importante VIP o comandante é.  Não é da minha conta, mas Min realmente apreciaria. O que significa que é um pouco da minha conta, e eu consideraria um grande favor. Vamos nos encontrar em Arborstone.  —Rama","cat":""}
 {"hash":3056450614350777294,"en":"BRVE","pt":"CORAJOSO","cat":""}
+{"hash":3061180368121117390,"en":"Defeat the remaining Risen.F","pt":"Derrote os Risen restantes.F","cat":""}
 {"hash":3079675641909255246,"en":"Contrary to certain folklore, springer kits are not hatched from eggs.<br>Combine 2 Yellow and 1 Red Springer Kits with 8 Unidentified Dyes in the Mystic Forge to create a White Springer Kit.","pt":"Ao contrário de certos folclores, os filhotes de springer não nascem de ovos.<br>Combine 2 filhotes de springer amarelos e 1 filhote de springer vermelho com 8 corantes não identificados na Forja Mística para criar um filhote de springer branco.","cat":""}
 {"hash":3090076598517590094,"en":"You've dealt a blow to the Svanir of Jormabakke.","pt":"Você desferiu um golpe contra os Svanir de Jormabakke.","cat":""}
 {"hash":3100751102118958926,"en":"Timekeeper Axe Skin[s]","pt":"Skin de Machado Guardião do Tempo[s]","cat":""}
@@ -1246,6 +1302,7 @@
 {"hash":3149218457646311758,"en":"For a short time after using this skill, whenever you use a weapon skill that costs initiative, remove conditions from yourself.'T","pt":"Por um curto período após usar esta habilidade, sempre que você usar uma habilidade com arma que custe iniciativa, remova as condições de si mesmo.","cat":""}
 {"hash":3154136045513659022,"en":"Lion's Gate has been recaptured!","pt":"O Portão do Leão foi recapturado!","cat":""}
 {"hash":3155345233420906766,"en":"Completed %num1%/%num2% Bell Choir Songs&","pt":"Concluído %num1%/%num2% Canções do Coro de Sinos&","cat":""}
+{"hash":3175772848824923854,"en":"Venom Training","pt":"Treinamento de Veneno","cat":""}
 {"hash":3181788610330944014,"en":"Remove any rotation and restore the decoration's original scale.&B","pt":"Remova qualquer rotação e restaure a escala original da decoração.&B","cat":""}
 {"hash":3198259670881663502,"en":"It is clear to any with half a brain that Joko is kidnapping these civilians to grow his army. One need only look at the numbers of the missing to conclude the lich is preparing for an invasion.","pt":"É óbvio para qualquer pessoa com um mínimo de inteligência que Joko está sequestrando esses civis para aumentar seu exército. Basta olhar para o número de desaparecidos para concluir que o lich está se preparando para uma invasão.","cat":""}
 {"hash":3232033970175738190,"en":"Form 0517b","pt":"Formulário 0517b","cat":""}
@@ -1278,11 +1335,13 @@
 {"hash":3573170160106527694,"en":"%str1%%str2%Adept Epaulets%str3%%str4%","pt":"%str1%%str2%Ombreiras Adeptas%str3%%str4%","cat":""}
 {"hash":3577699556564279566,"en":"Mystical Beast Axe Skin[s]","pt":"Aparência de Machado Besta Mística[s]","cat":""}
 {"hash":3578835844695546958,"en":"Recipe[s]: Togo's Guise","pt":"Receita[s]: Disfarce de Togo","cat":""}
+{"hash":3595288485870337934,"en":"Swampworn Lowland Shore Gear Box[pl:\"Boxes\"]","pt":"Caixa de Equipamentos para Costas de Terras Baixas Desgastadas pelo Pântano[pl:\"Caixas\"]","cat":""}
 {"hash":3595988684919891726,"en":"+60 Concentration +28%% Magic Find while Under the Effect of a Boon +10%% Experience from Kills","pt":"+60 Concentração +28%% Encontrar Magia sob o Efeito de uma Dádiva +10%% Experiência por Abates","cat":""}
 {"hash":3609622088464714638,"en":"A recipe to make an ascended heavy coat with Sentinel (+Vitality, +Power, and +Toughness) stats.","pt":"Uma receita para fazer um casaco pesado ascendido com os atributos Sentinela (+Vitalidade, +Poder e +Resistência).","cat":""}
 {"hash":3617973846579963214,"en":"You are not currently in a squad. In order to post into this category, you must create a squad.","pt":"Você não faz parte de um esquadrão no momento. Para publicar nesta categoria, você precisa criar um esquadrão.","cat":""}
 {"hash":3618661176238370318,"en":"Refresh Rate:","pt":"Taxa de atualização:","cat":""}
 {"hash":3620740068072326350,"en":"Perfected Shield","pt":"Escudo aperfeiçoado","cat":""}
+{"hash":3622091007916315790,"en":"Let the burden of bitterness, The curse of Sidony befall, Isgarren, in solitary sorrow, Alone in his tower.  Enslaved to Tyria, he claims perfection, May his reputation be blighted, His position stolen, his perception blinded, This eternal grudge befalls him.  Who stands at the gate, Who is doomed to watch over all, Standing above the ground, Watching, ever waiting.  Isgarren, the father, cries in vain, Back bent in passive supplication, The weight of the sky he will carry. This solitude remains, endless,  Lest the seer of all itself should end, The heavy sky will oppress him so long as he remains. So speaks Sidony, So it is written, so it will be done.","pt":"Que o fardo da amargura, A maldição de Sidonia recaia sobre, Isgarren, em solitária tristeza, Sozinho em sua torre.  Escravizado a Tyria, ele reivindica a perfeição, Que sua reputação seja arruinada, Sua posição roubada, sua percepção cegada, Este rancor eterno recaia sobre ele.  Aquele que está no portão, Aquele que está condenado a vigiar sobre tudo, De pé acima do solo, Vigiando, sempre esperando.  Isgarren, o pai, chora em vão, Com as costas curvadas em súplica passiva, O peso do céu ele carregará. Esta solidão permanece, sem fim,  Para que o vidente de tudo em si mesmo deve acabar, O céu pesado o oprimirá enquanto ele permanecer. Assim fala Sidony, Assim está escrito, assim será feito.","cat":""}
 {"hash":3625345060768654734,"en":"Shadow Serpent Scepter","pt":"Cetro da Serpente Sombria","cat":""}
 {"hash":3638500448174930254,"en":"Morph-o-Matic Hammer","pt":"Martelo Morph-o-Matic","cat":""}
 {"hash":3644383146775862286,"en":"\"Somewhere, there's a cow about to sneak up on somebody.\"(","pt":"\"Em algum lugar, há uma vaca prestes a surpreender alguém.\"","cat":""}
@@ -1349,6 +1408,7 @@
 {"hash":4118780403350221134,"en":"Complete the Retrospective Runaround Jumping Puzzle","pt":"Complete o quebra-cabeça de saltos da Retrospectiva Runaround","cat":""}
 {"hash":4127151469915396174,"en":"Tide Turner: Caledon Forest","pt":"Vira-marés: Caledon Forest","cat":""}
 {"hash":4130231017438910414,"en":"Savage Rise: In a cave behind the Rolling Devil nest.","pt":"Ascensão Selvagem: Em uma caverna atrás do ninho do Diabo Rolante.","cat":""}
+{"hash":4133653922063626702,"en":"Bright Inquisitor Weapon Box[pl:\"Boxes\"]%?","pt":"Caixa de Armas do Inquisidor Brilhante[pl:\"Caixas\"]%?","cat":""}
 {"hash":4135958691202482446,"en":"Press [lbracket]%str1%[rbracket] to consume energy and ascend, or descend to replenish energy.","pt":"Pressione [lbracket]%str1%[rbracket] para consumir energia e subir, ou desça para repor energia.","cat":""}
 {"hash":4138654501278085006,"en":"%str1% Complete","pt":"%str1% Completo","cat":""}
 {"hash":4141541700790391246,"en":"Pearl[s]","pt":"Pérola[s]","cat":""}
@@ -1370,6 +1430,7 @@
 {"hash":4271541789856396878,"en":"Gather Unbound Magic","pt":"Reúna Magia Desencadeada","cat":""}
 {"hash":4278825858130401870,"en":"\"Your life for mine.\"  Use the unrelenting power of blood magic to heal yourself by draining the life from your foes. Siphon dark energies into healing for your allies, allowing them to cheat death and live on.","pt":"\"Sua vida pela minha.\"  Use o poder implacável da magia de sangue para se curar drenando a vida de seus inimigos. Canalize energias sombrias para curar seus aliados, permitindo que eles enganem a morte e continuem vivendo.","cat":""}
 {"hash":4281024405670336206,"en":"Craft schematics to manufacture banners that offer allies a 10%% boost to gathering chance for 30 minutes.#T","pt":"Crie esquemas para fabricar banners que oferecem aos aliados um bônus de 10%% na chance de coleta por 30 minutos.#T","cat":""}
+{"hash":4281265480299453198,"en":"Recover the stolen shard from the trolls in Risewild Hills.","pt":"Recupere o fragmento roubado dos trolls em Risewild Hills.","cat":""}
 {"hash":4285812318964375054,"en":"Teletransportar para Ponto de referência da aldeia de Applenook? Isso custará:","pt":"Teletransportar para Ponto de Referência da Aldeia de Applenook? Isso custará:","cat":""}
 {"hash":4286355688006405262,"en":"Harness the earth itself to crush your enemies.","pt":"Utilize a própria terra para esmagar seus inimigos.","cat":""}
 {"hash":4286477023293140686,"en":"Hollow Victory","pt":"Vitória Vazia","cat":"api"}
@@ -1378,6 +1439,8 @@
 {"hash":4307402594444058638,"en":"\"Acquired\" Leather Shoes","pt":"Sapatos de couro \"adquiridos\"","cat":""}
 {"hash":4314506030884062670,"en":"Common Charr Salvage[pl:\"Salvage\"]","pt":"Salvamento de Charr Comum[pl:\"Salvamento\"]","cat":""}
 {"hash":4321039079300435470,"en":"This package contains a Flower Corsage Shoulder Skin and a Flower Eyepatch Skin.)I","pt":"Este pacote contém uma skin de ombro com flor e uma skin de tapa-olho com flor.","cat":""}
+{"hash":4332626687596124046,"en":"Recipe[s]: Prickly Pear Pie<T","pt":"Receita[s]: Torta de Pera Espinhosa<T","cat":""}
+{"hash":4338950586914086670,"en":"%str1%%str2%Titanplate Light Crown%str3%%str4%","pt":"%str1%%str2%Coroa de Luz Titanplate%str3%%str4%","cat":""}
 {"hash":4356347277647096590,"en":"Master your bond with Raven and receive greater bonuses from Raven gates and barrier shrines.","pt":"Aprimore seu vínculo com Raven e receba bônus maiores dos portais de Raven e santuários de barreira.","cat":""}
 {"hash":4380727971299736206,"en":"Tovar is grateful for your help.","pt":"Tovar agradece sua ajuda.","cat":""}
 {"hash":4400983644965629454,"en":"While airborne and moving at high speed, hold to climb. Release to level out.","pt":"Durante o voo e em alta velocidade, mantenha pressionado para subir. Solte para nivelar.","cat":""}
@@ -1408,6 +1471,7 @@
 {"hash":4667423065260268622,"en":"Put a full-body outfit on your character, or preview locked and unlocked outfits.","pt":"Vista seu personagem com uma roupa de corpo inteiro ou visualize roupas bloqueadas e desbloqueadas.","cat":""}
 {"hash":4685040655501526798,"en":"Castaway Fintan","pt":"Fintan, o náufrago","cat":""}
 {"hash":4727840194179112142,"en":"%str1%%str2%Glittering Longbow%str3%%str4%","pt":"%str1%%str2%Arco Longo Brilhante%str3%%str4%","cat":""}
+{"hash":4736276718225381006,"en":"Saltspray Longbow","pt":"Arco Longo Saltspray","cat":""}
 {"hash":4753672118305719950,"en":"Windshear Scarps","pt":"Escarpas de cisalhamento do vento","cat":""}
 {"hash":4770129457913456974,"en":"Rytlock Brimstone","pt":"Enxofre Rytlock","cat":""}
 {"hash":4774034023874003662,"en":"Mad Realm Dagger","pt":"Adaga do Reino Louco","cat":""}
@@ -1422,7 +1486,9 @@
 {"hash":4884396802549221902,"en":"Bronze Shield Backing[s]","pt":"Suporte de escudo de bronze[s]","cat":"api"}
 {"hash":4890123537941947214,"en":"Search for signs of tigers on the beach to the west.\"A","pt":"Procure por sinais de tigres na praia a oeste.\"A","cat":""}
 {"hash":4907616035195212942,"en":"Astral Resolution","pt":"Resolução Astral","cat":""}
+{"hash":4926257556140081486,"en":"At last....","pt":"Afinal....","cat":""}
 {"hash":4933111764702160974,"en":"Dog Trainer","pt":"Adestrador de cães","cat":""}
+{"hash":4935806803363264142,"en":"Would you like to cancel finding additional players for this group?","pt":"Deseja cancelar a busca por jogadores adicionais para este grupo?","cat":""}
 {"hash":4936805811340189774,"en":"Throw a crystal shard and bleed a foe.,","pt":"Arremesse um fragmento de cristal e faça o inimigo sangrar.","cat":""}
 {"hash":4945065213105120974,"en":"Cave","pt":"Caverna","cat":""}
 {"hash":4970688426182282318,"en":"Forgotten Band","pt":"Banda Esquecida","cat":""}
@@ -1467,8 +1533,10 @@
 {"hash":5413509894728085518,"en":"Stories yet untold despite the tower that marks a spooky site. When humans flee their home of old, where they settle cannot be told.","pt":"Histórias ainda não contadas, apesar da torre que marca um local misterioso. Quando os humanos fogem de seu lar ancestral, o lugar para onde se estabelecem permanece um mistério.","cat":""}
 {"hash":5429838148517946766,"en":"Ochre","pt":"Ocre","cat":""}
 {"hash":5442416527966425806,"en":"[lbracket]Healing Mist[rbracket]","pt":"[lbracket]Névoa Curativa[rbracket]","cat":""}
+{"hash":5454548011415533198,"en":"So they stretched their paws, raised their hindquarters, and headed northwest.¨","pt":"Então eles esticaram as patas, levantaram a traseira e seguiram para noroeste.","cat":""}
 {"hash":5461988831566216462,"en":"Oiled Orichalcum Helmet Casing[s]E?","pt":"Revestimento de capacete de oricalco oleado[s]E?","cat":""}
 {"hash":5462469479563051790,"en":"Speak to Cecil the Strong Arm.","pt":"Fale com Cecil, o Braço Forte.","cat":""}
+{"hash":5473836542119407886,"en":"Hatched with care.<br>Combine 1 Silver and Gold, 1 Red and White, and 1 Black and Green Cuckoo Hatchling with 20 Unidentified Dyes in the Mystic Forge to create a Blazing Cuckoo Hatchling.&","pt":"Chocado com cuidado.<br>Combine 1 Filhote de Cuco Prateado e Dourado, 1 Vermelho e Branco e 1 Preto e Verde com 20 Corantes Não Identificados na Forja Mística para criar um Filhote de Cuco Flamejante.&","cat":""}
 {"hash":5476063758870954638,"en":"Double-click to apply this look to any other focus.T","pt":"Clique duas vezes para aplicar este visual a qualquer outro foco.","cat":""}
 {"hash":5484257489643636622,"en":"Chunk[s] of Refined Dredge Ore&","pt":"Pedaço[s] de minério de dragagem refinado&","cat":""}
 {"hash":5487283425538637582,"en":"Deploy Field Tech Turret","pt":"Implantar Torre de Tecnologia de Campo","cat":""}
@@ -1476,7 +1544,9 @@
 {"hash":5508432617879687246,"en":"Found on the Veteran Jotun Spirit at Theign Kenning in Dredgehaunt Cliffs.","pt":"Encontrado no Veteran Jotun Spirit em Theign Kenning, nos Penhascos Dredgehaunt.","cat":""}
 {"hash":5509527597539727182,"en":"Proxemics Lab","pt":"Laboratório de Proxêmica","cat":""}
 {"hash":5517107640769987086,"en":"The shrines have lost power!","pt":"Os santuários perderam energia!","cat":""}
+{"hash":5517316790191600718,"en":"Berserker's Darksteel Plated Inscription[s]","pt":"Inscrição revestida de aço negro do Berserker[s]","cat":""}
 {"hash":5527963531298197006,"en":"Scroll 1, Verse 8","pt":"Rolo 1, Versículo 8","cat":""}
+{"hash":5533782098152469966,"en":"Attach","pt":"Anexar","cat":""}
 {"hash":5544861313614548046,"en":"%str1%%str2%Warden Hammer%str3%%str4%","pt":"%str1%%str2%Martelo do Guarda%str3%%str4%","cat":""}
 {"hash":5554632157485338766,"en":"Cured Coarse Leather Square[s]@","pt":"Quadrado de couro curtido grosso[s]@","cat":""}
 {"hash":5576671062098522446,"en":"Tytone Perch Reactor","pt":"Reator Tytone Perch","cat":""}
@@ -1501,6 +1571,7 @@
 {"hash":5736453440528737678,"en":"Tropical Beach Gear Bag[s]","pt":"Bolsa para Equipamentos de Praia Tropical[s]","cat":""}
 {"hash":5754548030648086990,"en":"Homestead Recipe Book[s]: Fractal Goods","pt":"Livro de Receitas da Fazenda[s]: Produtos Fractais","cat":""}
 {"hash":5763173621736893710,"en":"Douse nearby flames in water.","pt":"Apague as chamas próximas com água.","cat":""}
+{"hash":5765417286435527694,"en":"Choice of Level 10 Enhanced Mighty Weapon°","pt":"Escolha de Arma Poderosa Aprimorada de Nível 10°","cat":""}
 {"hash":5768036318356181454,"en":"Magnus's Left Eye Patch Skin[s]","pt":"Pele do tapa-olho esquerdo de Magnus[s]","cat":""}
 {"hash":5769358831632939470,"en":"- Unsubstantiated rumors place our sylvari suspect, Astorra, hiding out in Caledon Forest in the Rowanwoods.","pt":"- Rumores infundados indicam que nosso suspeito sylvari, Astorra, está escondido na Floresta Caledon, em Rowanwoods.","cat":""}
 {"hash":5771189024797696782,"en":"Get Equipped Fashion","pt":"Equipe-se com Moda","cat":""}
@@ -1535,6 +1606,7 @@
 {"hash":6057151129152697934,"en":"The south excavation device has been secured.","pt":"O dispositivo de escavação sul foi fixado.","cat":""}
 {"hash":6083684172994290126,"en":"%str1%%str2%Trickster's Shoes%str3%%str4%","pt":"%str1%%str2%Sapatos do Trapaceiro%str3%%str4%","cat":""}
 {"hash":6086557282869300558,"en":"Recipe[s]: Gift of Venom","pt":"Receita[s]: Dádiva de Veneno","cat":""}
+{"hash":6090147547067042958,"en":"Used to craft Damask Coats.","pt":"Utilizado para confeccionar casacos de damasco.","cat":""}
 {"hash":6110339899026655822,"en":"Modniir Battle Hymn[s]","pt":"Hino de Batalha Modniir[s]","cat":""}
 {"hash":6115222004326934286,"en":"Defeated a Saltspray Dragon","pt":"Derrotei um Dragão de Névoa Salina","cat":""}
 {"hash":6117065682230632398,"en":"Lovestruck Sword","pt":"Espada Apaixonada","cat":""}
@@ -1577,6 +1649,7 @@
 {"hash":6419143753475535566,"en":"Defender's Sledge of the Red Witch","pt":"Martelo do Defensor da Bruxa Vermelha","cat":""}
 {"hash":6426560952498335438,"en":"Increase your guilds skill in the field of Economy to level 5.6","pt":"Aumente a habilidade da sua guilda na área de Economia para o nível 5.6.","cat":""}
 {"hash":6436891049975673998,"en":"Always was the best way to get my thoughts down, like I'm doing a report for Rytlock or something.","pt":"Sempre foi a melhor maneira de organizar meus pensamentos, como se eu estivesse fazendo um relatório para o Rytlock ou algo assim.","cat":""}
+{"hash":6453160822727678606,"en":"Use your warclaw's strong sense of smell through the harsh magic to locate enemies and places to construct calibration thumpers.","pt":"Use o olfato aguçado do seu warclaw para atravessar a magia implacável e localizar inimigos e lugares para construir calibradores de impacto.","cat":""}
 {"hash":6453743370111322062,"en":"Visit the Guild Initiative notary inside the Guild Initiative Headquarters in Lion's Arch.\"G","pt":"Visite o cartório da Guild Initiative dentro da sede da Guild Initiative em Arco de Leão.","cat":""}
 {"hash":6460468379632326030,"en":"Replay: %str1%","pt":"Repetição: %str1%","cat":""}
 {"hash":6479653282548257742,"en":"Heritage Bandana[s]","pt":"Bandana Heritage[s]","cat":""}
@@ -1584,6 +1657,7 @@
 {"hash":6500487161843173454,"en":"Shadow Turquoise","pt":"Sombra Turquesa","cat":""}
 {"hash":6515096156507048526,"en":"Teleri Village","pt":"Vila Teleri","cat":""}
 {"hash":6544971244188759310,"en":"Defeat Ulgoth the Modniir and his minions.","pt":"Derrote Ulgoth, o Modniir, e seus asseclas.","cat":""}
+{"hash":6555784152095235214,"en":"Trove[s] of Tales of Dungeon DelvingO?","pt":"Tesouro[s] de Contos de Exploração de MasmorrasO?","cat":""}
 {"hash":6558410823818860430,"en":"Guild Karma Boost[s]","pt":"Aumento de Karma da Guilda[s]","cat":""}
 {"hash":6590472310139804686,"en":"Airport (Green)<brx>• Defeat pilot to hold and capture objective<br>• Collect oil to fuel airship<br>• Purchase air strike grenades to call fleet when airship's fueled<br>• 30 points on capture<br>• 10 points per scoring tick","pt":"Aeroporto (Verde)<brx>• Derrote o piloto para manter e capturar o objetivo<br>• Colete óleo para abastecer a aeronave<br>• Compre granadas de ataque aéreo para chamar a frota quando a aeronave estiver abastecida<br>• 30 pontos na captura<br>• 10 pontos por ciclo de pontuação","cat":""}
 {"hash":6600589361189089934,"en":"Complete the Collapsed Observatory Jumping Puzzle","pt":"Complete o quebra-cabeça de saltos do Observatório Desabado","cat":""}
@@ -1607,10 +1681,12 @@
 {"hash":6775024645619335246,"en":"Bowl[s] of \"Elon Red\"","pt":"Tigela[s] de \"Elon Vermelho\"","cat":""}
 {"hash":6778472254831518414,"en":"Hullgarden Pier Waypoint","pt":"Ponto de referência do píer de Hullgarden","cat":""}
 {"hash":6799474124900945806,"en":"Recipe[s]: Seraph Pearl Bludgeoner'I","pt":"Receita[s]: Seraph Pearl Bludgeoner'I","cat":""}
+{"hash":6839020480996509326,"en":"Sorrow in These Halls: The Wizard's Tower","pt":"Tristeza nestes corredores: A torre do mago","cat":""}
 {"hash":6844346969350255886,"en":"Redirect Anomaly","pt":"Redirecionar anomalia","cat":""}
 {"hash":6846157620455842958,"en":"Sheriff Padra","pt":"Xerife Padra","cat":""}
 {"hash":6850681093541866126,"en":"Kill the drakes infesting the cave pools.,","pt":"Mate os dragões que infestam os lagos da caverna.","cat":""}
 {"hash":6852711648186387022,"en":"Crystal-Tipped Shell","pt":"Concha com ponta de cristal","cat":""}
+{"hash":6853347880898388686,"en":"I couldn't tell what she was thinking, but I told her everything.ET","pt":"Eu não conseguia entender o que ela estava pensando, mas contei tudo para ela.","cat":""}
 {"hash":6856429844830865678,"en":"Scholar Worfmir appreciates your help.","pt":"O acadêmico Worfmir agradece sua ajuda.","cat":""}
 {"hash":6858272812186542222,"en":"Fledgling Constellation","pt":"Constelação Nascente","cat":""}
 {"hash":6875000174703330190,"en":"Collection: Skyscale of Ice","pt":"Coleção: Escama Celeste de Gelo","cat":""}
@@ -1631,6 +1707,7 @@
 {"hash":7050282570442914062,"en":"%str1%%str2%Ogre Harbinger%str3%%str4%","pt":"%str1%%str2%Ogro Precursor%str3%%str4%","cat":""}
 {"hash":7090972045390932622,"en":"A scaling five-man dungeon displaced by time and space that grants players greater rewards as they delve deeper into the Mists.","pt":"Uma masmorra escalável para cinco jogadores, deslocada no tempo e no espaço, que concede aos jogadores recompensas maiores à medida que se aprofundam nas Brumas.","cat":""}
 {"hash":7097407985080043342,"en":"Zenith Reaver Skin[s]","pt":"Skin Zenith Reaver[s]","cat":""}
+{"hash":7105648397372396494,"en":"%str1%%str2%Pale Branch Spear%str3%%str4%","pt":"%str1%%str2%Lança de Ramo Pálido%str3%%str4%","cat":""}
 {"hash":7130256605298600014,"en":"Forecastle Rock","pt":"Rochedo da proa","cat":""}
 {"hash":7161310243847077518,"en":"The golem ley-line cannon was destroyed.","pt":"O canhão de linha ley do golem foi destruído.","cat":""}
 {"hash":7163931957913849422,"en":"Warhound Clompers","pt":"Cães de guerra Clompers","cat":""}
@@ -1641,6 +1718,7 @@
 {"hash":7177190457912626958,"en":"Recipe[s]: Oysters with Spicy Sauce","pt":"Receita[s]: Ostras com Molho Apimentado","cat":""}
 {"hash":7185545551168732174,"en":"Shattered Containment Pod","pt":"Cápsula de contenção destruída","cat":""}
 {"hash":7206157909076172366,"en":"Thank you for purchasing Guild Wars 2: Elder Dragon Saga.","pt":"Obrigado por adquirir Guild Wars 2: Elder Dragon Saga.","cat":""}
+{"hash":7217278000761086350,"en":"Balthazar's Weapon Box[pl:\"Boxes\"]","pt":"Caixa de Armas de Baltazar[pl:\"Caixas\"]","cat":""}
 {"hash":7219033611193875790,"en":"Mystical Beast Torch","pt":"Tocha da Besta Mística","cat":""}
 {"hash":7219671616674211982,"en":"Gift[s] of Patience","pt":"Dom[s] da Paciência","cat":""}
 {"hash":7220245274618785166,"en":"The Vigil, the Durmand Priory, and the Order of Whispers are organizations that struggle against the evils of the world, ignoring matters of politics or race in order to focus on the larger threats across Tyria.","pt":"A Vigília, o Priorado de Durmand e a Ordem dos Sussurros são organizações que lutam contra os males do mundo, ignorando questões políticas ou raciais para se concentrarem nas maiores ameaças que assolam Tyria.","cat":""}
@@ -1687,12 +1765,14 @@
 {"hash":7638397230852508558,"en":"Salvaged from the Perfected Hammer. Used to craft The Colossus.EB","pt":"Recuperado do Martelo Aperfeiçoado. Usado para criar o Colosso.EB","cat":""}
 {"hash":7645774890943434702,"en":"Evening Grass Dye[s]","pt":"Tintura de grama noturna[s]","cat":""}
 {"hash":7646704734894004238,"en":"Engineer","pt":"Engenheiro","cat":""}
+{"hash":7658165875947423758,"en":"Krytan that it's led to a surge of so-called \"tourist pricing.\"","pt":"Krytan afirma que isso levou a um aumento nos chamados \"preços para turistas\".","cat":""}
 {"hash":7664717547996053774,"en":"Grants an additional chance of obtaining powerful loot from enemies in Drizzlewood Coast.GC","pt":"Concede uma chance adicional de obter itens valiosos de inimigos na Costa de Drizzlewood.GC","cat":""}
 {"hash":7681085835865799118,"en":"Cathedral of Glorious Victory","pt":"Catedral da Gloriosa Vitória","cat":""}
 {"hash":7704230645975914958,"en":"Pike's Ambition (Level 44):","pt":"A ambição de Pike (Nível 44):","cat":""}
 {"hash":7709793585869030606,"en":"Silly Scimitar Skin[s]","pt":"Pele de Cimitarra Boba[s]","cat":""}
 {"hash":7710209386018229966,"en":"Bluebell","pt":"Campânula","cat":""}
 {"hash":7710582239280440462,"en":"Triumphant Distortion","pt":"Distorção Triunfal","cat":""}
+{"hash":7724371652814312142,"en":"Season 3: Bronze Guild Challenger TrophyH?","pt":"Temporada 3: Troféu de Desafiante de Guilda de Bronze?","cat":""}
 {"hash":7725239745718254286,"en":"Overlooking the Brand.","pt":"Ignorando a marca.","cat":""}
 {"hash":7726221086233006286,"en":"Zinn's Study Guide[s]","pt":"Guia de estudo de Zinn[s]","cat":""}
 {"hash":7733015720176674638,"en":"The festival has concluded for this year! You will be returned home in 20 minutes.","pt":"O festival deste ano terminou! Você retornará para casa em 20 minutos.","cat":""}
@@ -1707,9 +1787,11 @@
 {"hash":7849362114842435790,"en":"Deluxe Leather Seating","pt":"Assentos de couro de luxo","cat":""}
 {"hash":7853312583638112398,"en":"Rejuvenation Booster[s]","pt":"Reforço de Rejuvenescimento[s]","cat":""}
 {"hash":7856340009071665550,"en":"Check the Seasonal Swap category under the Promotions tab to see which items are returning to and leaving the store.","pt":"Confira a categoria Troca Sazonal na aba Promoções para ver quais itens estão retornando e quais estão saindo da loja.","cat":""}
+{"hash":7881844513183416270,"en":"String Bow","pt":"Arco de corda","cat":""}
 {"hash":7885132689443133582,"en":"Immortal Halo Package now available!","pt":"O pacote Immortal Halo já está disponível!","cat":""}
 {"hash":7887374579790241998,"en":"Modified Long B.O.W.","pt":"Arco longo modificado","cat":""}
 {"hash":7890535537484712654,"en":"Recipe[s]: Bounty Hunter's Breastplate","pt":"Receita[s]: Peitoral do Caçador de Recompensas","cat":""}
+{"hash":7898167439937283406,"en":"This field operation has been filed with the records name \"Falling Star.\" I'd like to request your help—in return, you will be eligible to take ownership of any recovered artifacts at or below the level we classify as \"locally threatening.\" Please rendezvous with Field Archivist Cierle in Lowland Shore at your earliest opportunity.","pt":"Esta operação de campo foi registrada com o nome \"Estrela Cadente\". Gostaria de solicitar sua ajuda; em troca, você poderá ficar com a propriedade de quaisquer artefatos recuperados que sejam considerados de \"ameaça local\" ou de nível inferior. Por favor, encontre-se com o Arquivista de Campo Cierle em Lowland Shore assim que possível.","cat":""}
 {"hash":7901777507577122318,"en":"Beryl Mithril Ring","pt":"Anel de Berilo Mithril","cat":""}
 {"hash":7901980778988150862,"en":"Commander of Blood[pl:\"Blood\"]","pt":"Comandante de Sangue[pl:\"Sangue\"]","cat":""}
 {"hash":7905118158395041678,"en":"Sever the threads of magic.","pt":"Cortar os fios da magia.","cat":""}
@@ -1744,6 +1826,7 @@
 {"hash":8220520999342753486,"en":"We're going to some temple. With Overseer Kuda. And the others. Going to run there! I can't wait! Can't wait! Let's go! Go! Go!/?","pt":"Vamos a um templo. Com o Supervisor Kuda. E os outros. Vamos correr para lá! Mal posso esperar! Mal posso esperar! Vamos! Vamos! Vamos!","cat":""}
 {"hash":8222471711976137998,"en":"Double-click to increase progress for the Expressive achievement.","pt":"Clique duas vezes para aumentar o progresso na conquista Expressiva.","cat":""}
 {"hash":8225577427959275854,"en":"Recipe[s]: Morbach's Metal Breather","pt":"Receita[s]: Respirador Metálico de Morbach","cat":""}
+{"hash":8248085197380943950,"en":"Super Long Bow Skin[s]","pt":"Pele de arco super longo[s]","cat":""}
 {"hash":8250457781069238990,"en":"The vines blocking the Eastgate of Tarir have been destroyed.LE","pt":"As vinhas que bloqueavam o Portão Leste de Tarir foram destruídas.","cat":""}
 {"hash":8251508475251794894,"en":"The Nature of Water[pl:\"Water\"];?","pt":"A natureza da água[pl:\"Água\"];?","cat":""}
 {"hash":8260271690465677710,"en":"Sweep your hammer forward to send flames rushing at your enemies.","pt":"Gire seu martelo para a frente para lançar chamas contra seus inimigos.","cat":""}
@@ -1797,6 +1880,7 @@
 {"hash":8632103786408771022,"en":"Watch out for the Chenflinker!","pt":"Cuidado com o Chenflinker!","cat":""}
 {"hash":8645557777016260878,"en":"Take cover!","pt":"Procure abrigo!","cat":""}
 {"hash":8649994923840979342,"en":"Available Now!<br>One Day<br>Only!","pt":"Disponível agora!<br>Apenas um dia<br>","cat":""}
+{"hash":8653792320227180110,"en":"of the Necromancer","pt":"do Necromante","cat":""}
 {"hash":8668232611799915854,"en":"Use lightning to tether and pull yourself to the target location.","pt":"Use raios para se conectar e se atrair até o local desejado.","cat":""}
 {"hash":8674968529796068942,"en":"You can't hide when you've already been spotted!","pt":"Não dá para se esconder quando você já foi visto!","cat":""}
 {"hash":8684381207403720654,"en":"Zehlon Ossa Elegy Mosaic[s]","pt":"Mosaico da Elegia de Zehlon Ossa[s]","cat":""}
@@ -1812,12 +1896,14 @@
 {"hash":8781994526047455374,"en":"War Supplies","pt":"Suprimentos de guerra","cat":"api"}
 {"hash":8782518325218210510,"en":"So Lifelike","pt":"Tão realista!","cat":""}
 {"hash":8817253851934345422,"en":"Dragon's Jade Avenger","pt":"Vingador de Jade do Dragão","cat":""}
+{"hash":8839954893533477262,"en":"Spiritwood Staff Head[s]","pt":"Cabeça do Cajado de Spiritwood[s]","cat":""}
 {"hash":8848888209226500238,"en":"Awakening the Druid Stone","pt":"Despertando a Pedra Druida","cat":""}
 {"hash":8854077435217823438,"en":"Polished Focus Core","pt":"Núcleo de foco polido","cat":""}
 {"hash":8855098075248030734,"en":"Metrica Province: Thaumanova Reactor%I","pt":"Província Metrica: Reator Thaumanova%I","cat":""}
 {"hash":8860879917245808590,"en":"%str1%%str2%Destroyer Axe%str3%%str4%","pt":"%str1%%str2%Machado Destruidor%str3%%str4%","cat":""}
 {"hash":8861152750920650510,"en":"Double-click to gain a metal rod.N","pt":"Clique duas vezes para obter uma barra de metal.N","cat":""}
 {"hash":8873648790594720526,"en":"You've unlocked your fourth profession skill.Ô","pt":"Você desbloqueou sua quarta habilidade profissional.","cat":""}
+{"hash":8877652125603563086,"en":"Complete the associated siege expertise achievement.","pt":"Conclua a conquista de especialização em cercos relacionada.","cat":""}
 {"hash":8890158429522696014,"en":"Longer","pt":"Mais longo","cat":""}
 {"hash":8890867324028330126,"en":"It is with considerable excitement that we await the results of our joint venture, Director. Now more than ever, it is vital that we reinforce this council and the asuran people for the journey ahead. The artifacts and technology that you will bring back to us will form the foundation for a new golden age.","pt":"É com grande entusiasmo que aguardamos os resultados de nossa parceria, Diretor. Agora, mais do que nunca, é vital que fortaleçamos este conselho e o povo asura para a jornada que temos pela frente. Os artefatos e a tecnologia que você nos trará de volta formarão a base para uma nova era de ouro.","cat":""}
 {"hash":8892378174443203854,"en":"Trader's Fog Machine Chest[s]","pt":"Baú da Máquina de Névoa do Comerciante[s]","cat":""}
@@ -1825,13 +1911,18 @@
 {"hash":8909849044877668878,"en":"[lbracket]Angry[rbracket]","pt":"[lbracket]Raiva[rbracket]","cat":""}
 {"hash":8912137369259658574,"en":"Your pet has a bond with you that increases its attributes each time you kill a foe. When it is defeated or deactivated, the bond is reset.","pt":"Seu animal de estimação possui um vínculo com você que aumenta seus atributos cada vez que você derrota um inimigo. Quando ele é derrotado ou desativado, o vínculo é zerado.","cat":""}
 {"hash":8923245253174326862,"en":"Snack Feast: Double-click to set out a Feast of Chickpea Salad to share with anyone in the area. Feast stays active for 5 minutes.:","pt":"Festa de Lanches: Clique duas vezes para preparar uma Festa de Salada de Grão-de-Bico para compartilhar com quem estiver por perto. A Festa permanece ativa por 5 minutos.","cat":""}
+{"hash":8925184541176104270,"en":"Plant a red mortar turret seed.¬","pt":"Plante uma semente de torre de morteiro vermelha.","cat":""}
 {"hash":8953621785624323662,"en":"Spicy Cheeseburger[s]","pt":"Cheeseburger Apimentado[s]","cat":""}
 {"hash":8956706461164049486,"en":"Rumor has it that Canach is in hiding somewhere near Bakestone Cavern.","pt":"Corre o boato de que Canach está escondido em algum lugar perto da Caverna Bakestone.","cat":""}
 {"hash":8963556240440697870,"en":"A recipe to make an ascended harpoon gun with Seraph (+Condition Damage, +Precision, +Concentration, and +Healing Power) stats.","pt":"Uma receita para criar uma arma de arpão ascendida com atributos Serafim (+Dano de Condição, +Precisão, +Concentração e +Poder de Cura).","cat":""}
+{"hash":8972983823050425230,"en":"Dragon Essence Scepter Skin[s]","pt":"Pele de Cetro de Essência de Dragão[s]","cat":""}
+{"hash":8976266881116544526,"en":"Deldrimor Steel Sword Blade[s]","pt":"Lâmina de espada de aço Deldrimor[s]","cat":""}
+{"hash":8983621059510706830,"en":"Heathen's Hold Waypoint","pt":"Ponto de passagem Heathen's Hold","cat":""}
 {"hash":8989043591694349902,"en":"The Maw is vulnerable. Attack it while you can.","pt":"A Boca está vulnerável. Ataque-a enquanto puder.","cat":""}
 {"hash":9011277152887503758,"en":"Scornheart","pt":"Coração de desprezo","cat":""}
 {"hash":9020014374474039758,"en":"Unlock the ability to use Apprentice Handiworker Crafting recipes. Also unlock additional homestead space and a higher tier resting bonus.","pt":"Desbloqueie a habilidade de usar receitas de Artesanato de Aprendiz. Além disso, desbloqueie espaço adicional na propriedade e um bônus de descanso de nível superior.","cat":""}
 {"hash":9050284268169550670,"en":"Shield Generator Mastery IV: Increases duration for Force Wall and Force Dome, and increases the average number of Force Ball bounces","pt":"Maestria do Gerador de Escudo IV: Aumenta a duração da Parede de Força e da Cúpula de Força, e aumenta o número médio de ricochetes da Bola de Força.","cat":""}
+{"hash":9051919345715717006,"en":"Used to craft longbows.<","pt":"Utilizado para fabricar arcos longos.","cat":""}
 {"hash":9057287728786599950,"en":"Plinth Timberland","pt":"Plinto Timberland","cat":""}
 {"hash":9061408177419865870,"en":"Sanctified Shoulders","pt":"Ombros Santificados","cat":""}
 {"hash":9062585369025803214,"en":"This will replace the appearance of any chest, leg, or boot armor, and it will unlock the skins in your account wardrobe.","pt":"Isso substituirá a aparência de qualquer armadura de peito, perna ou bota e desbloqueará as skins no seu guarda-roupa da conta.","cat":""}
@@ -1851,5 +1942,6 @@
 {"hash":9147176854005809038,"en":"Endless Champion Angry Chest Tonic[s]","pt":"Tônico de Peito Irritado do Campeão Infinito[s]","cat":""}
 {"hash":9158324819227684174,"en":"A traveling krewe is interviewing vacationers southeast of this waypoint.","pt":"Um grupo itinerante está entrevistando turistas a sudeste deste ponto de referência.","cat":""}
 {"hash":9200283826771351438,"en":"Double-click to choose an ascended weapon with Dire stats.","pt":"Clique duas vezes para escolher uma arma ascendida com atributos Dire.","cat":""}
+{"hash":9203790824738951950,"en":"Outlasting its keepers, the orchard reclaims the barrens.F","pt":"Sobrevivendo aos seus guardiões, o pomar retoma o terreno árido.","cat":""}
 {"hash":9210712830636587150,"en":"A recipe to make an ascended axe with Shaman (+Vitality, +Condition Damage, and +Healing Power) stats.","pt":"Uma receita para criar um machado ascendido com atributos de Xamã (+Vitalidade, +Dano de Condição e +Poder de Cura).","cat":""}
 {"hash":9211815408354585742,"en":"Jade Prosthesis Gauntlet ?","pt":"Manopla protética de jade?","cat":""}
